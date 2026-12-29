@@ -1,0 +1,198 @@
+{
+  "document_number": "2026-26178",
+  "type": "Proposed Rule",
+  "title": "Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines; Correction",
+  "abstract": "This document corrects a notice extending to January 4, 2027, the public comment period following the public advisory committee meetings on the \"Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines\" proposed rule.",
+  "action": "Notice of advisory committee meetings; correction.",
+  "dates": "Correction effective December 23, 2026.",
+  "publication_date": "2026-12-23",
+  "comments_close_on": null,
+  "effective_on": "2026-12-23",
+  "correction_of": null,
+  "corrections": [],
+  "related_documents": {
+    "Docket No. PHMSA-2025-0019": [
+      {
+        "document_number": "2025-09078",
+        "relationship_type": null,
+        "html_url": "/d/2025-09078",
+        "action": "Advance notice of proposed rulemaking (ANPRM).",
+        "publication_date": "2025-05-21",
+        "title": "Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines",
+        "docket_number": "Docket No. PHMSA-2025-0019"
+      },
+      {
+        "document_number": "2026-13805",
+        "relationship_type": null,
+        "html_url": "/d/2026-13805",
+        "action": "Notice of proposed rulemaking (NPRM).",
+        "publication_date": "2026-07-08",
+        "title": "Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines",
+        "docket_number": "Docket No. PHMSA-2025-0019"
+      },
+      {
+        "document_number": "2026-23209",
+        "relationship_type": null,
+        "html_url": "/d/2026-23209",
+        "action": "Notice of advisory committee meetings.",
+        "publication_date": "2026-11-16",
+        "title": "Pipeline Safety: Meetings of the Liquid and Gas Pipeline Advisory Committees",
+        "docket_number": "Docket No. PHMSA-2025-0019"
+      },
+      {
+        "document_number": "2026-25869",
+        "relationship_type": null,
+        "html_url": "/d/2026-25869",
+        "action": "Notice of advisory committee meetings; extension of comment period.",
+        "publication_date": "2026-12-21",
+        "title": "Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines",
+        "docket_number": "Docket No. PHMSA-2025-0019"
+      }
+    ]
+  },
+  "agencies": [
+    {
+      "raw_name": "DEPARTMENT OF TRANSPORTATION",
+      "name": "Transportation Department",
+      "id": 492,
+      "url": "https://www.federalregister.gov/agencies/transportation-department",
+      "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+      "parent_id": null,
+      "slug": "transportation-department"
+    },
+    {
+      "raw_name": "Pipeline and Hazardous Materials Safety Administration",
+      "name": "Pipeline and Hazardous Materials Safety Administration",
+      "id": 408,
+      "url": "https://www.federalregister.gov/agencies/pipeline-and-hazardous-materials-safety-administration",
+      "json_url": "https://www.federalregister.gov/api/v1/agencies/408",
+      "parent_id": 492,
+      "slug": "pipeline-and-hazardous-materials-safety-administration"
+    }
+  ],
+  "dockets": [
+    {
+      "supporting_documents": [
+        {
+          "title": "LPAC Repair Criteria meeting Dec 3",
+          "document_id": "PHMSA-2025-0019-0090"
+        },
+        {
+          "title": "LPAC Repair Criteria meeting Dec 2",
+          "document_id": "PHMSA-2025-0019-0089"
+        },
+        {
+          "title": "GPAC Repair Criteria meeting Dec 2",
+          "document_id": "PHMSA-2025-0019-0088"
+        },
+        {
+          "title": "GPAC and LPAC Briefings and Votes Dec. 2-3",
+          "document_id": "PHMSA-2025-0019-0087"
+        },
+        {
+          "title": "Draft Environmental Assessment (DEA)",
+          "document_id": "PHMSA-2025-0019-0037"
+        },
+        {
+          "title": "Preliminary Regulatory Impact Analysis (PRIA)",
+          "document_id": "PHMSA-2025-0019-0036"
+        },
+        {
+          "title": "Repair Criteria NPRM-Gas Transmission and Hazardous Liquid Annual Report Forms and Instructions",
+          "document_id": "PHMSA-2025-0019-0034"
+        }
+      ],
+      "agency_name": "PHMSA",
+      "documents": [
+        {
+          "comment_count": 0,
+          "comment_start_date": "2026-12-23",
+          "updated_at": "2026-12-23T12:59:18.090-05:00",
+          "comment_url": "https://www.regulations.gov/commenton/PHMSA-2025-0019-0093",
+          "allow_late_comments": false,
+          "id": "PHMSA-2025-0019-0093",
+          "comment_end_date": null,
+          "regulations_dot_gov_open_for_comment": false
+        }
+      ],
+      "supporting_documents_count": 7,
+      "id": "PHMSA-2025-0019",
+      "title": "Pipeline Safety:  Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines"
+    }
+  ],
+  "cfr_references": [
+    {
+      "chapter": null,
+      "citation_url": null,
+      "part": "192",
+      "title": 49
+    },
+    {
+      "chapter": null,
+      "citation_url": null,
+      "part": "195",
+      "title": 49
+    }
+  ],
+  "comment_url": null,
+  "regulations_dot_gov_info": {
+    "supporting_documents": [
+      {
+        "title": "LPAC Repair Criteria meeting Dec 3",
+        "document_id": "PHMSA-2025-0019-0090"
+      },
+      {
+        "title": "LPAC Repair Criteria meeting Dec 2",
+        "document_id": "PHMSA-2025-0019-0089"
+      },
+      {
+        "title": "GPAC Repair Criteria meeting Dec 2",
+        "document_id": "PHMSA-2025-0019-0088"
+      },
+      {
+        "title": "GPAC and LPAC Briefings and Votes Dec. 2-3",
+        "document_id": "PHMSA-2025-0019-0087"
+      },
+      {
+        "title": "Draft Environmental Assessment (DEA)",
+        "document_id": "PHMSA-2025-0019-0037"
+      },
+      {
+        "title": "Preliminary Regulatory Impact Analysis (PRIA)",
+        "document_id": "PHMSA-2025-0019-0036"
+      },
+      {
+        "title": "Repair Criteria NPRM-Gas Transmission and Hazardous Liquid Annual Report Forms and Instructions",
+        "document_id": "PHMSA-2025-0019-0034"
+      }
+    ],
+    "regulatory_plan": {
+      "html_url": "https://www.federalregister.gov/regulations/2137-AF44/pipeline-safety-repair-criteria-for-hazardous-liquid-and-gas-transmission-pipelines",
+      "title": "Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines"
+    },
+    "comments_count": 0,
+    "agency_id": "PHMSA",
+    "comments_url": "https://www.regulations.gov/docketBrowser?rpp=50&so=DESC&sb=postedDate&po=0&dct=PS&D=PHMSA-2025-0019",
+    "supporting_documents_count": 7,
+    "docket_id": "PHMSA-2025-0019",
+    "document_id": "PHMSA-2025-0019-0093",
+    "regulation_id_number": "2137-AF44",
+    "title": "Pipeline Safety:  Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines",
+    "checked_regulationsdotgov_at": "2026-12-24T21:55:07Z"
+  },
+  "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26178/pipeline-safety-repair-criteria-for-hazardous-liquid-and-gas-transmission-pipelines-correction",
+  "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26178.pdf",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/23/2026-26178.txt",
+  "full_text_xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/12/23/2026-26178.xml",
+  "citation": "91 FR 85291",
+  "docket_ids": [
+    "Docket No. PHMSA-2025-0019"
+  ],
+  "regulation_id_numbers": [
+    "2137-AF44"
+  ],
+  "significant": true,
+  "start_page": 85291,
+  "end_page": 85291,
+  "subtype": null
+}

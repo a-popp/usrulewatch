@@ -1,0 +1,26 @@
+# Human review decisions for US Rule Watch.
+#
+# Copy this file to overrides.toml and fill in decisions after reviewing
+# flags with: uv run usrulewatch review list / review show <id>
+#
+# Each entry overrides a computed display value for one document. The key is
+# the doc_key: "<document_number>|<publication_date>".
+#
+# Overrides are applied at the end of every backfill/update run. They pin the
+# source hash of the document version they were reviewed against: if the
+# upstream document changes, the override goes stale and the document is
+# re-flagged for review instead of silently using the old decision.
+#
+# Example: the FCC robocall item where the API field holds the reply-comment
+# deadline (March 29) but the general comment deadline is February 26. After
+# verifying against the PDF, pin the correct value:
+#
+# [document."2026-26380|2026-12-28"]
+# display_comment_deadline = "2027-02-26"
+#
+# Example: the PHMSA wrong-year case (2026-25869), where the agency text says
+# "January 4, 2026" but published 2026-12-21 and the later correction document
+# 2026-26178 confirms 2027:
+#
+# [document."2026-25869|2026-12-21"]
+# display_comment_deadline = "2027-01-04"

@@ -1,0 +1,175 @@
+{
+  "document_number": "2026-26227",
+  "type": "Proposed Rule",
+  "title": "Reconsideration of Reclassification of Areas in Illinois, Indiana, Michigan, and Wisconsin to Serious for the 2015 Ozone National Ambient Air Quality Standards",
+  "abstract": "The U.S. Environmental Protection Agency (EPA) is seeking comment on a determination that the Allegan County, Michigan (MI); Berrien County, MI; Chicago, Illinois-Indiana-Wisconsin (IL-IN-WI); Milwaukee, WI; Muskegon County, MI; Sheboygan County, WI; and the Illinois portion of the St. Louis, Missouri (MO)-IL areas did not attain the 2015 ozone National Ambient Air Quality Standards (NAAQS) by the applicable attainment date. The effect of not attaining by the applicable attainment date is that the areas are reclassified by operation of law to \"Serious\" nonattainment for the 2015 ozone NAAQS. On December 17, 2024, the EPA published a final action which determined that the seven areas did not attain the 2015 ozone NAAQS by the Moderate area attainment date (\"December 2024 Rule\"). On July 16, 2026, the EPA received a petition for reconsideration of that final action from the State of Wisconsin. On July 28, 2026, the EPA granted the petition for reconsideration and stated the Agency's intention to undergo a notice and comment rulemaking. Therefore, the EPA is seeking comment on the determination that the seven areas did not attain by the attainment date.",
+  "action": "Proposed rule.",
+  "dates": "Comments must be received on or before January 22, 2027.",
+  "publication_date": "2026-12-23",
+  "comments_close_on": "2027-01-22",
+  "effective_on": null,
+  "correction_of": null,
+  "corrections": [],
+  "related_documents": {
+    "EPA-R05-OAR-2024-0546": [
+      {
+        "document_number": "2024-29137",
+        "relationship_type": "refers_to_antecedent_by_citation",
+        "html_url": "/d/2024-29137",
+        "action": "Final determination.",
+        "publication_date": "2024-12-17",
+        "title": "Findings of Failure To Attain and Reclassification of Areas in Illinois, Indiana, Michigan, Ohio, and Wisconsin as Serious for the 2015 Ozone National Ambient Air Quality Standards",
+        "docket_number": "EPA-R05-OAR-2024-0546"
+      }
+    ]
+  },
+  "agencies": [
+    {
+      "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+      "name": "Environmental Protection Agency",
+      "id": 145,
+      "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+      "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+      "parent_id": null,
+      "slug": "environmental-protection-agency"
+    }
+  ],
+  "dockets": [
+    {
+      "supporting_documents": [
+        {
+          "title": "Wisconsin Reclassification Reconsideration Response",
+          "document_id": "EPA-R05-OAR-2024-0546-0017"
+        },
+        {
+          "title": "Cover Letter and WDNR Petition for Reconsideration- Serious Reclassification",
+          "document_id": "EPA-R05-OAR-2024-0546-0016"
+        },
+        {
+          "title": "2023 Wisconsin Ambient Air Monitoring Data Certification – Criteria Network Data",
+          "document_id": "EPA-R05-OAR-2024-0546-0014"
+        },
+        {
+          "title": "2023 Indiana Annual SLAMS Data Certification Report",
+          "document_id": "EPA-R05-OAR-2024-0546-0013"
+        },
+        {
+          "title": "Illinois EPA Ambient Air Monitoring Data Certification for Calendar Year 2023",
+          "document_id": "EPA-R05-OAR-2024-0546-0012"
+        },
+        {
+          "title": "2022 Wisconsin Ambient Air Monitoring Data Certification – Criteria Network Data",
+          "document_id": "EPA-R05-OAR-2024-0546-0011"
+        },
+        {
+          "title": "2022 Indiana Annual SLAMS Data Certification Report",
+          "document_id": "EPA-R05-OAR-2024-0546-0010"
+        },
+        {
+          "title": "Illinois EPA Ambient Air Monitoring Data Certification for Calendar Year 2022",
+          "document_id": "EPA-R05-OAR-2024-0546-0009"
+        },
+        {
+          "title": "2021 Wisconsin Ambient Air Monitoring Data Certification – Criteria Network Data",
+          "document_id": "EPA-R05-OAR-2024-0546-0008"
+        },
+        {
+          "title": "2021 Indiana Annual SLAMS Data Certification Report",
+          "document_id": "EPA-R05-OAR-2024-0546-0007"
+        }
+      ],
+      "agency_name": "EPA",
+      "documents": [
+        {
+          "comment_count": 3,
+          "comment_start_date": "2026-12-23",
+          "updated_at": "2026-12-26T00:56:12.505-05:00",
+          "comment_url": "https://www.regulations.gov/commenton/EPA-R05-OAR-2024-0546-0015",
+          "allow_late_comments": false,
+          "id": "EPA-R05-OAR-2024-0546-0015",
+          "comment_end_date": "2027-01-23",
+          "regulations_dot_gov_open_for_comment": true
+        }
+      ],
+      "supporting_documents_count": 15,
+      "id": "EPA-R05-OAR-2024-0546",
+      "title": "FFA and Reclassification of areas in IL, IN, MI, OH, and WI as Serious for the 2015 Ozone NAAQS"
+    }
+  ],
+  "cfr_references": [
+    {
+      "chapter": null,
+      "citation_url": null,
+      "part": "81",
+      "title": 40
+    }
+  ],
+  "comment_url": "http://www.regulations.gov/commenton/EPA-R05-OAR-2024-0546-0015",
+  "regulations_dot_gov_info": {
+    "supporting_documents": [
+      {
+        "title": "Wisconsin Reclassification Reconsideration Response",
+        "document_id": "EPA-R05-OAR-2024-0546-0017"
+      },
+      {
+        "title": "Cover Letter and WDNR Petition for Reconsideration- Serious Reclassification",
+        "document_id": "EPA-R05-OAR-2024-0546-0016"
+      },
+      {
+        "title": "2023 Wisconsin Ambient Air Monitoring Data Certification – Criteria Network Data",
+        "document_id": "EPA-R05-OAR-2024-0546-0014"
+      },
+      {
+        "title": "2023 Indiana Annual SLAMS Data Certification Report",
+        "document_id": "EPA-R05-OAR-2024-0546-0013"
+      },
+      {
+        "title": "Illinois EPA Ambient Air Monitoring Data Certification for Calendar Year 2023",
+        "document_id": "EPA-R05-OAR-2024-0546-0012"
+      },
+      {
+        "title": "2022 Wisconsin Ambient Air Monitoring Data Certification – Criteria Network Data",
+        "document_id": "EPA-R05-OAR-2024-0546-0011"
+      },
+      {
+        "title": "2022 Indiana Annual SLAMS Data Certification Report",
+        "document_id": "EPA-R05-OAR-2024-0546-0010"
+      },
+      {
+        "title": "Illinois EPA Ambient Air Monitoring Data Certification for Calendar Year 2022",
+        "document_id": "EPA-R05-OAR-2024-0546-0009"
+      },
+      {
+        "title": "2021 Wisconsin Ambient Air Monitoring Data Certification – Criteria Network Data",
+        "document_id": "EPA-R05-OAR-2024-0546-0008"
+      },
+      {
+        "title": "2021 Indiana Annual SLAMS Data Certification Report",
+        "document_id": "EPA-R05-OAR-2024-0546-0007"
+      }
+    ],
+    "comments_count": 3,
+    "agency_id": "EPA",
+    "comments_url": "https://www.regulations.gov/docketBrowser?rpp=50&so=DESC&sb=postedDate&po=0&dct=PS&D=EPA-R05-OAR-2024-0546",
+    "supporting_documents_count": 15,
+    "docket_id": "EPA-R05-OAR-2024-0546",
+    "document_id": "EPA-R05-OAR-2024-0546-0015",
+    "regulation_id_number": null,
+    "title": "FFA and Reclassification of areas in IL, IN, MI, OH, and WI as Serious for the 2015 Ozone NAAQS",
+    "checked_regulationsdotgov_at": "2026-12-27T09:55:04Z"
+  },
+  "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26227/reconsideration-of-reclassification-of-areas-in-illinois-indiana-michigan-and-wisconsin-to-serious",
+  "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26227.pdf",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/23/2026-26227.txt",
+  "full_text_xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/12/23/2026-26227.xml",
+  "citation": "91 FR 85267",
+  "docket_ids": [
+    "EPA-R05-OAR-2024-0546",
+    "FRL-13719-01-R5"
+  ],
+  "regulation_id_numbers": [],
+  "significant": null,
+  "start_page": 85267,
+  "end_page": 85272,
+  "subtype": null
+}

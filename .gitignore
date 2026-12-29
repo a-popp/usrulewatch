@@ -1,0 +1,23 @@
+# BEGIN MANAGED DEVIN WORKSPACE ENTRIES
+!.devin/
+!.devin/config.json
+!.devin/hooks.v1.json
+!.devin/hooks/
+!.devin/hooks/pre_tool_guard.py
+!.devin/guard-policy.json
+!.devin/mcp_config.json
+.devin/config.local.json
+.devin/mcp_config.local.json
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+# END MANAGED DEVIN WORKSPACE ENTRIES
+
+# local data: sqlite db, caches
+var/
+data/
+__pycache__/
+*.pyc
+.venv/

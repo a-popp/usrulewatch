@@ -1,0 +1,715 @@
+<PRORULE>
+            <PREAMB>
+                <AGENCY TYPE="S">FEDERAL COMMUNICATIONS COMMISSION</AGENCY>
+                <CFR>47 CFR Parts 2, 15, and 90</CFR>
+                <DEPDOC>[GN Docket No. 13-111; FCC 26-80; FR ID 384315]</DEPDOC>
+                <SUBJECT>Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities</SUBJECT>
+                <AGY>
+                    <HD SOURCE="HED">AGENCY:</HD>
+                    <P>Federal Communications Commission.</P>
+                </AGY>
+                <ACT>
+                    <HD SOURCE="HED">ACTION:</HD>
+                    <P>Proposed rule.</P>
+                </ACT>
+                <SUM>
+                    <HD SOURCE="HED">SUMMARY:</HD>
+                    <P>In this document, the Federal Communications Commission (FCC or Commission) adopted a Fourth Notice of Proposed Rulemaking that seeks comment on a proposed framework to deauthorize unlicensed part 15 operations in the correctional facility context and on mechanisms to authorize the deployment of jamming solutions on unlicensed spectrum. To further develop the record, the Commission also seeks comment on application of jamming solutions to satellite communications. Finally, the Commission seeks comment on potential adjustments to wireless provider networks to provide additional safeguards for the implementation of jamming solutions, possible additional solutions provider compliance or monitoring obligations to protect authorized users, including public safety users, as well as an approach whereby the Commission would establish “quiet zones” in and around certain correctional facilities.</P>
+                </SUM>
+                <EFFDATE>
+                    <HD SOURCE="HED">DATES:</HD>
+                    <P>Interested parties may file comments on or before February 26, 2027; and reply comments on or before March 29, 2027. Written comments on the Initial Regulatory Flexibility Analysis (IRFA) in this document must have a separate and distinct heading designating them as responses to the IRFA and must be submitted on or before January 27, 2027.</P>
+                </EFFDATE>
+                <ADD>
+                    <HD SOURCE="HED">ADDRESSES:</HD>
+                    <P>
+                        Pursuant to §§ 1.415 and 1.419 of the Commission's rules, 47 CFR 1.415, 1.419, interested parties may file comments and reply comments on or before the dates indicated in the 
+                        <E T="02">DATES</E>
+                         section of this document. You may submit comments, identified by GN Docket No. 13-111, by any of the following methods:
+                    </P>
+                    <P>
+                        • 
+                        <E T="03">Electronic Filers: Comments may be filed electronically using the internet by accessing the ECFS: https://www.fcc.gov/ecfs.</E>
+                    </P>
+                    <P>
+                        • 
+                        <E T="03">Paper Filers: Parties who choose to file by paper must file an original and one copy of each filing.</E>
+                    </P>
+                    <P>
+                        • 
+                        <E T="03">Filings can be sent by hand or messenger delivery, by commercial courier, or by the U.S. Postal Service. All filings must be addressed to the Secretary, Federal Communications Commission.</E>
+                    </P>
+                    <P>
+                        • 
+                        <E T="03">Hand-delivered or messenger-delivered paper filings for the Commission's Secretary are accepted between 8:00 a.m. and 4:00 p.m. by the FCC's mailing contractor at 9050 Junction Drive, Annapolis Junction, MD 20701. All hand deliveries must be held together with rubber bands or fasteners. Any envelopes and boxes must be disposed of before entering the building.</E>
+                    </P>
+                    <P>
+                        • 
+                        <E T="03">Commercial courier deliveries (any deliveries not by the U.S. Postal Service) must be sent to 9050 Junction Drive, Annapolis Junction, MD 20701.</E>
+                    </P>
+                    <P>
+                        • 
+                        <E T="03">Filings sent by U.S. Postal Service First-Class Mail, Priority Mail, and Priority Mail Express must be sent to 45 L Street NE, Washington, DC 20554.</E>
+                    </P>
+                    <P>
+                        • 
+                        <E T="03">People with Disabilities:</E>
+                         To request materials in accessible formats for people with disabilities (braille, large print, electronic files, audio format), send an email to fcc504@
+                        <E T="03">fcc.gov</E>
+                         or call the Consumer &amp; Governmental Affairs Bureau at 202-418-0530.
+                    </P>
+                </ADD>
+                <FURINF>
+                    <HD SOURCE="HED">FOR FURTHER INFORMATION CONTACT:</HD>
+                    <P>
+                        For additional information on this proceeding, contact 
+                        <E T="03">combatcontraband@fcc.gov</E>
+                        .
+                    </P>
+                </FURINF>
+            </PREAMB>
+            <SUPLINF>
+                <HD SOURCE="HED">SUPPLEMENTARY INFORMATION:</HD>
+                <P>
+                    This is a summary of the Commission's Fourth Further Notice of Proposed Rulemaking (
+                    <E T="03">Fourth FNPRM</E>
+                    ) in GN Docket No. 13-111; FCC 26-80, adopted on November 19, 2026, and released on November 20, 2026. The full text of this document is available for public inspection and can be downloaded at 
+                    <E T="03">https://docs.fcc.gov/public/attachments/FCC-26-80A1.pdf</E>
+                     or by using the search function for GN Docket No. 13-111 on the Commission's Electronic Comment Filing System (ECFS) web page at 
+                    <E T="03">https://www.fcc.gov/ecfs/.</E>
+                </P>
+                <P>
+                    <E T="03">Ex Parte Status:</E>
+                     The proceeding this Fourth FNPRM initiates shall be treated as a “permit-but-disclose” proceeding in accordance with the Commission's 
+                    <E T="03">ex parte</E>
+                     rules. Persons making 
+                    <E T="03">ex parte</E>
+                     presentations must file a copy of any written presentation or a memorandum summarizing any oral presentation within two business days after the presentation (unless a different deadline applicable to the Sunshine period applies). Persons making oral 
+                    <E T="03">ex parte</E>
+                     presentations are reminded that memoranda summarizing the presentation must (1) list all persons attending or otherwise participating in the meeting at which the 
+                    <E T="03">ex parte</E>
+                     presentation was made, and (2) summarize all data presented and arguments made during the presentation. If the presentation consisted in whole or in part of the presentation of data or arguments already reflected in the presenter's written comments, memoranda or other filings in the proceeding, the presenter may provide citations to such data or arguments in his or her prior comments, memoranda, or other filings (specifying the relevant page and/or paragraph numbers where such data or arguments can be found) in lieu of summarizing them in the memorandum. Documents shown or given to Commission staff during 
+                    <E T="03">ex parte</E>
+                     meetings are deemed to be written 
+                    <E T="03">ex parte</E>
+                     presentations and must be filed consistent with § 1.1206(b). In proceedings governed by § 1.49(f) or for which the Commission has made available a method of electronic filing, written 
+                    <E T="03">ex parte</E>
+                     presentations and memoranda summarizing oral 
+                    <E T="03">ex parte</E>
+                     presentations, and all attachments thereto, must be filed through the electronic comment filing system available for that proceeding, and must be filed in their native format (
+                    <E T="03">e.g.,</E>
+                     .doc, .xml, .ppt, searchable .pdf). Participants in this proceeding should familiarize themselves with the Commission's 
+                    <E T="03">ex parte</E>
+                     rules.
+                </P>
+                <P>
+                    <E T="03">Regulatory Flexibility Act:</E>
+                     The Commission has prepared an Initial Regulatory Flexibility Analysis (IRFA) concerning the potential impact of rule 
+                    <PRTPAGE P="86121"/>
+                    and policy change proposals on small entities in the Notice. The Commission invites the general public, in particular small businesses, to comment on the IRFA. Comments must be filed by the deadlines for comments on the Notice indicated on the first page of this document and must have a separate and distinct heading designating them as responses to the IRFA.
+                </P>
+                <P>
+                    <E T="03">Paperwork Reduction Act:</E>
+                     This document may contain proposed new or modified information collection requirements. The Commission, as part of its continuing effort to reduce paperwork burdens, invites the general public and the Office of Management and Budget (OMB) to comment on any information collection requirements contained in this document, as required by the Paperwork Reduction Act of 1995, Public Law 104-13. In addition, pursuant to the Small Business Paperwork Relief Act of 2002, Public Law 107-198, see 44 U.S.C. 3506(c)(4), the Commission seeks specific comment on how the Commission might further reduce the information collection burden for small business concerns with fewer than 25 employees.
+                </P>
+                <P>
+                    <E T="03">Providing Accountability Through Transparency Act:</E>
+                     The Providing Accountability Through Transparency Act, Public Law 118-9, requires each agency, in providing notice of a rulemaking, to post online a brief plain-language summary of the proposed rule. The required summary of this Notice is available at 
+                    <E T="03">https://www.fcc.gov/proposed-rulemakings</E>
+                    .
+                </P>
+                <HD SOURCE="HD1">Synopsis</HD>
+                <P>1. In this Fourth FNPRM, the Commission seeks comment on a proposed framework to deauthorize unlicensed part 15 operations in the correctional facility context and on mechanisms to authorize the deployment of jamming solutions on unlicensed spectrum. To further develop the record, we seek comment on application of jamming solutions to satellite communications. Finally, we seek comment on potential adjustments to wireless provider networks to provide additional safeguards for the implementation of jamming solutions, possible additional solutions provider compliance or monitoring obligations to protect authorized users, including public safety users, as well as an approach whereby the Commission would establish “quiet zones” in and around certain correctional facilities.</P>
+                <HD SOURCE="HD2">A. Unlicensed Operations Under Part 15</HD>
+                <P>
+                    2. In the 
+                    <E T="03">Third FNPRM,</E>
+                     published in the 
+                    <E T="04">Federal Register</E>
+                     on November 26, 2025 (90 FR 54248), the Commission sought comment on whether we should expand deauthorization to enable jamming that might address contraband wireless devices not relying on spectrum commonly licensed to wireless providers and deployed as part of a commercial wireless network. The Commission sought comment on whether devices operating on an unlicensed basis or other radio services not covered by the deauthorization rule are a substantial problem in correctional facilities and, if so, on the appropriate framework through which to authorize jamming solutions. As the Commission explained, part 15 of the Commission's rules permits users to operate RF devices without a Commission-issued individual license, and therefore, our amendment to rule § 1.903 does not affect wireless devices operating under the part 15 rules. Specifically, the Commission sought comment on the scope of inmate use of Wi-Fi in contraband wireless devices in correctional facilities, including whether inmates are using Wi-Fi hotspots inside or outside of correctional facilities to access Wi-Fi signals. Also, recognizing the widespread use of Wi-Fi and unlicensed devices for security applications, the Commission asked whether correctional facilities rely on unlicensed devices for essential security operations, 
+                    <E T="03">e.g.,</E>
+                     wireless security cameras.
+                </P>
+                <P>3. Commenters offer some evidence that inmates are exploiting unlicensed devices for contraband use. The record also includes substantial opposition to authorizing jamming of spectrum used by unlicensed devices from groups arguing that such an approach is premature or not adequately considered. Our goal in this proceeding is to provide the corrections community with additional tools to combat contraband wireless devices in correctional facilities by authorizing jamming solutions that can be deployed expeditiously and effectively, with appropriate safeguards built into the regulatory framework. We share the concern that if inmates are able to easily circumvent jamming solutions by using unlicensed devices, then jamming could become less effective. We therefore seek additional comment on the scope of the problem of contraband devices operating on an unlicensed basis and propose a framework below to authorize jamming solutions of such devices. We welcome submission of additional information in the record evidencing inmates communicating via unlicensed devices, including the types of devices inmates are using. We seek comment on whether inmates are using cellphones with built-in Wi-Fi hotspot capabilities or stand-alone transmitting devices that act as mobile hotspots to enable access to the internet. We also seek comment on whether other protocols are being used in addition to Wi-Fi and Bluetooth. We invite commenters to indicate whether stakeholders anticipate that contractual arrangements for the deployment of jamming solutions will include requirements to cover both traditional commercial spectrum, as well as unlicensed devices.</P>
+                <P>
+                    4. We are aware that contraband wireless devices could “tether” to authorized devices in the surrounding area outside of the correctional facility (
+                    <E T="03">e.g.,</E>
+                     the parking lot or other geographic areas in sufficiently close proximity to the facility perimeter) or potentially authorized wireless devices inside of the facility (
+                    <E T="03">e.g.,</E>
+                     employee devices, vendor devices). We seek comment on the extent to which “tethering” is an existing problem. Further, we seek comment on the technology available and measures needed for jamming solutions to achieve the stated goal of blocking contraband Wi-Fi devices, while protecting devices operating on unlicensed spectrum that are essential to providing security and monitoring in correctional facilities, or that are used by inmates for educational purposes. We seek comment on whether inmates are able to misappropriate authorized Wi-Fi devices, for example tablets, to circumvent security and monitoring protocols.
+                </P>
+                <P>
+                    5. 
+                    <E T="03">Deauthorization of Contraband Part 15 Devices.</E>
+                     In the 
+                    <E T="03">Third FNPRM,</E>
+                     the Commission sought comment on the appropriate deauthorization approach and authorization framework to permit jamming solutions to target unlicensed devices consistent with section 333 of the Act. Some commenters argue that the Commission did not offer a legal theory for how a deauthorization rule based on § 1.9003 could apply to unlicensed operations. We propose to deauthorize contraband part 15 devices by amending § 15.1 of the Commission's rules to indicate that, where an intentional radiator meets the definition of a contraband wireless device in § 1.9003 of the rules (
+                    <E T="03">i.e.,</E>
+                     where possession or operation within a correctional facility is prohibited by federal, state, or local law, or a correctional facility rule, regulation, or policy) and is located within a correctional facility where a jamming solution is authorized, operation of such device is not permitted and therefore may be subject to jamming solutions consistent with section 333 of the Act. Although part 15 devices must accept any and all interference, and the 
+                    <PRTPAGE P="86122"/>
+                    Commission has not adopted specific rules prohibiting Wi-Fi blocking, the Commission previously has found that Wi-Fi blocking is a violation of section 333. We believe that our proposal to deauthorize contraband wireless devices in correctional facilities where a jamming solution is authorized will address stakeholder uncertainty regarding compliance with section 333 of the Act. We recognize that our proposed approach to part 15 device deauthorization would apply only to areas where the operation of 
+                    <E T="03">all</E>
+                     part 15 devices is expressly prohibited as contraband, and we do not propose to deauthorize, or permit the jamming of, part 15 devices in correctional facilities in areas where part 15 device usage is permitted by a correctional facility, for example inmate tablet use for educational purposes. Contrary to Public Knowledge's contention, we do not believe that proposing to authorize jamming solutions to address contraband part 15 device use in correctional facilities rises to the level of economic or political importance requiring application of the major questions doctrine.
+                </P>
+                <P>
+                    6. 
+                    <E T="03">Authorizing Part 15 Jamming Solutions.</E>
+                     We note that the Commission's 
+                    <E T="03">Third FNPRM</E>
+                     did not propose a specific regulatory framework that permits jamming solutions for part 15 operations consistent with section 333 of the Act, but sought comment on whether such an approach was in the public interest. Notwithstanding their legal and policy objections to the authorization of jamming generally, both CTIA and Verizon suggest that any Commission approach to authorizing jamming should not exclude technologies, such as Wi-Fi, as failure to do so creates loopholes for inmates to exploit.
+                </P>
+                <P>7. The record describes inmate use of unlicensed devices for unauthorized communications that can jeopardize public safety, and we therefore propose rules to authorize jamming solutions operating on spectrum currently used on an unlicensed basis under part 15, particularly Wi-Fi. We propose that a solutions provider seeking to operate a jamming solution in a correctional facility intended to prevent unlicensed contraband wireless device use must obtain a part 90 overlay license and fully comply with the adopted part 90 rules governing proof of concept testing, overlay license application requirements, and core technical rules and safeguards, in the same manner as applicants seeking to deploy jamming solutions on licensed commercial spectrum. We propose to amend part 15 of the Commission's rules to indicate that the operation of a jamming solution on certain spectrum bands, heretofore available for unlicensed part 15 device operations, requires a Commission license under our new part 90 overlay licensing rules. Importantly, however, we clarify that the part 1 leasing approach to authorizing jamming solutions, available in licensed bands as reflected in part 90, would not be an option for an applicant seeking an authorization to operate a jamming solution in a correctional facility targeted at unlicensed part 15 operations. As the Commission emphasized, wireless providers do not have licenses to operate on spectrum identified as available for Wi-Fi under part 15, and therefore the part 1, subpart X leasing approach is entirely inapplicable. Accordingly, we propose that applicants seeking authorization for a jamming solution in a correctional facility must apply for an overlay license under our new part 90 rules adopted in the Third Report and Order. We seek comment on this proposed approach, including the costs and benefits.</P>
+                <P>
+                    8. In the 
+                    <E T="03">Third FNPRM,</E>
+                     the Commission specifically asked whether a part 90 overlay license for spectrum on which unlicensed devices operate should be a separate part 90 license only for those identified spectrum bands, or whether it should be combined with a more expansive part 90 license that covers a mix of licensed bands, as well as the bands most commonly used by unlicensed devices. We propose that for administrative efficiency, overlay license applicants can apply for whichever spectrum bands they seek authority to jam, including a mix of licensed bands and bands currently used for unlicensed operations. We seek comment on these proposals and whether there are other preferred alternatives to license jamming operations targeting unlicensed operations, including specific changes that would be required to our part 15 rules and the part 90 rules adopted herein.
+                </P>
+                <P>9. In the Third Report and Order, we recognize that a solutions provider will typically enter into a contractual relationship with a department of corrections (DOC) to provide a jamming solution, and we require that an applicant seeking such a license through either an overlay or lease to include a certification in its application that a contract with a DOC exists to provide jamming at the relevant facility. As leasing is not an option for part 15 operations, we propose and seek comment on requiring applicants seeking a part 90 overlay authorization to operate jamming solutions on the bands that support part 15 operations to include in its application a certification that it has entered into a contract that requires the solutions provider to block or otherwise deny access to unlicensed part 15 transmissions.</P>
+                <P>
+                    10. In terms of technical requirements, the Commission sought comment in the 
+                    <E T="03">Third FNPRM</E>
+                     on the specific bands we should authorize for jamming solutions aimed at stemming the use of unlicensed devices. Specifically, the Commission asked whether the rules should be flexible to permit jamming solutions for any band where unlicensed devices can operate (including the same bands on which services allocated in the frequency allocation table operate), or only the most commonly used bands. The Commission explained that part 15 of the Commission's rules permits users to operate RF devices without a Commission-issued individual license. Although users can access many spectrum bands on this basis, the majority of unlicensed devices used for communications (
+                    <E T="03">e.g.,</E>
+                     Wi-Fi and Bluetooth) typically only operate across a few bands, 
+                    <E T="03">i.e.,</E>
+                     in the 2.4 GHz, 5 GHz, and 6 GHz bands.
+                </P>
+                <P>11. We propose at this time to license jamming solutions for operation on the following bands currently available for part 15 unlicensed operation: 2400-2483.5 MHz, 5150-5250 MHz, 5250-5350 MHz, 5470-5725 MHz, 5725-5850 MHz, 5850-5895 MHz, 5925-6425 MHz, 6425-6525 MHz, 6525-6875 MHz, and 6875-7125 MHz. We believe this approach addresses the most commonly used unlicensed devices, including Wi-Fi devices, that could be operational in correctional facilities, and we seek comment on our proposal, including the costs and benefits.</P>
+                <P>
+                    12. 
+                    <E T="03">Table of Allocations.</E>
+                     To facilitate deployment of jamming solutions in the bands where Wi-Fi typically operates, we propose to apply the US footnote to the U.S. Table, adopted in the Third Report and Order, that established a primary fixed and land mobile service allocation for jamming solution operations, to the following additional bands: 2400-2483.5 MHz, 5150-5250 MHz, 5250-5350 MHz, 5470-5725 MHz, 5725-5850 MHz, 5850-5895 MHz, 5925-6425 MHz, 6425-6525 MHz, 6525-6875 MHz, and 6875-7125 MHz. Specifically, to reflect the additional bands, we propose and seek comment on amending this footnote to read as follows: “US566 A jamming solution may be authorized subject to part 90, subpart Z of this chapter to prevent the operation of wireless devices in correctional facilities deemed 
+                    <PRTPAGE P="86123"/>
+                    contraband through a federal, state or local law, or a correctional facility rule, regulation, or policy. Jamming solution operation is permitted under a primary allocation in the fixed and land mobile services, limited to an authorized jamming containment area within a correctional facility. Operation beyond the authorized jamming containment area is strictly prohibited, is on a non-interference basis, and shall not cause harmful interference to authorized services or devices.” We seek comment on this proposal, including the costs and benefits.
+                </P>
+                <P>
+                    13. In the 
+                    <E T="03">Third FNPRM,</E>
+                     the Commission noted that unlicensed operations, in contrast to licensed operations where technical rules assume an exclusive licensee, often require technical provisions to facilitate sharing of the bands and to protect authorized incumbents in the bands from unlicensed users. Therefore, the Commission sought comment on how to ensure that jamming solutions adequately protect authorized incumbent users operating on such bands from harmful interference. The Commission sought comment on what technical rules should apply to jamming solutions intended to prevent unlicensed devices from communicating, including the specific rules that should or should not apply in each band of interest. The Commission asked whether, for example, we should allow a jamming solution to transmit over entire bands used by unlicensed devices with one hundred percent duty cycle, and what the transmit power limit and out-of-band emission limit characteristics should be for such a jamming solution. The Commission also sought comment on the appropriate interference protection obligations to impose on jamming solutions with respect to authorized unlicensed device operations inside or in the surrounding area outside of a correctional facility. With regard to these technical issues, the Commission requested that commenters provide relevant interference analyses to justify their positions.
+                </P>
+                <P>
+                    14. The Wi-Fi Alliance expresses concern that allowing jammers to interfere with Wi-Fi and other unlicensed devices would be a 
+                    <E T="03">de facto</E>
+                     licensed service, operating with primary status in bands that are designated for unlicensed use, a result that would require changes to the Table of Frequency Allocations and essentially upend the premise of part 15 operations. Further, the Wi-Fi Alliance argues that, unlike the tailoring of authorizations on licensed spectrum in a way that avoids the jamming of permitted devices, there could be no such tailoring if the Commission permits the jamming of unlicensed devices, leading to unacceptable collateral damage to nearby communities, essential services, and legitimate communications inside correctional facilities. The Bluetooth SIG expresses particular concern regarding how a jamming solution deployment might affect unlicensed devices operating in the vicinity of a correctional facility, including critical health-related devices, and urges the Commission to impose a requirement on licensees not to cause interference to these devices. To address this concern, the Bluetooth SIG recommends the following potential solutions: signal capturing, containment requirements, remediation duty, pre-deployment interference analysis, and transparency and oversight. The Bluetooth SIG also suggests that the Commission ensure protections for authorized part 15 devices inside correctional facilities, listing examples of wireless devices used for facility operations and management, such as body-worn cameras, security cameras, security systems, and lighting systems. We seek comment on these issues.
+                </P>
+                <P>
+                    15. 
+                    <E T="03">Power Limits for Jamming Solutions that Target Unlicensed Operations.</E>
+                     We propose to apply a radiated power spectral density (PSD) limit for jamming solutions aimed at stemming unlicensed device usage in correctional facilities that corresponds with the power limit typically used for part 15 Wi-Fi operations. In the 
+                    <E T="03">Third FNPRM,</E>
+                     the Commission highlighted the most commonly used bands for Wi-Fi and sought comment on a variety of issues related to how jamming solutions can best address unlicensed operations within a correctional facility. These issues include the need to account for the diverse set of protocols and modulation schemes, including frequency hopping, used by these devices to maximize their ability to successfully operate in noisy RF environments, which bands jamming should be permitted in, and what technical rules should apply to jamming solutions that target unlicensed operations. We received no comments providing input on appropriate technical limits for jamming solutions for Wi-Fi connections that might be established to enable communications with contraband wireless devices.
+                </P>
+                <P>
+                    16. We note that the maximum power permitted varies in the bands commonly used for Wi-Fi, and that our part 15 rules are designed to be flexible to accommodate a wide range of applications. We seek to facilitate effective jamming solutions and recognize that it may not be feasible to apply the exact current part 15 power limits for all jamming solutions. We therefore propose and seek comment on a single radiated power limit for jamming solutions that is equivalent, on a per megahertz basis, to a transmitter operating at a typical bandwidth at maximum power for most of the bands currently used for Wi-Fi (
+                    <E T="03">i.e.,</E>
+                     4 watts total radiated power). Although this power is permitted in a channel bandwidth as low as 500 kHz, most Wi-Fi devices spread the power over at least a 20 megahertz bandwidth, equating to a power spectral density of 200 mW/MHz (23 dBm/MHz) Equivalent Isotropic Radiated Power (EIRP). We propose this power level as necessary to effectively jam contraband devices operating as part 15 devices within the jamming containment area(s). We believe that there are several factors supporting the use of this power limit for jamming solutions across a range of bands that support unlicensed operations, such as Wi-Fi. For example, we expect jamming solutions to be professionally installed in controlled environments so as not to cause harmful interference outside the jamming containment area. Further, for jamming solutions that seek to operate on various Unlicensed National Information Infrastructure bands across the 5.15-7.125 GHz band, it may prove more efficient to produce a single transmitter that operates across the entire band, and for a solutions provider to install notch filters where necessary to meet applicable band-specific out-of-band-emission (OOBE) limits, rather than to adjust power levels on a band-by-band basis when many of these bands are adjacent. Moreover, the PSD we are proposing would be uniformly applied across the 2.4 GHz, 5 GHz, and 6 GHz bands. We believe that any solution that meets such criteria for the 2.4 GHz band should similarly meet that same criteria for the higher bands, given that they are subject to more propagation and building penetration losses. We recognize that our proposal assumes that the jamming solution is properly installed to curb emissions outside the jamming containment areas, so as to not cause harmful interference to authorized devices.
+                </P>
+                <P>
+                    17. Given the controlled deployment environment of correctional facilities, and to facilitate a streamlined regulatory approach that allows consistent operation across adjacent bands with varying power limits, we propose and seek comment on permitting a 23 dBm/MHz EIRP for jamming solutions across all the bands noted above that support 
+                    <PRTPAGE P="86124"/>
+                    Wi-Fi operations, in the interest of regulatory parity and efficient jamming solution design. We seek comment on whether this PSD level is necessary regardless of whether the jamming solution uses a wideband noise signal to blanket the spectrum bands, which may be more effective for jamming frequency hopping systems, or uses a sweeping signal that rapidly sweeps across the bands to match unlicensed devices that use other modulation techniques, such as orthogonal frequency-division multiplexing. We seek comment on whether the proposed 23 dBm/MHz EIRP level is appropriate or whether a lower limit should be considered given that we anticipate that the antennas associated with jamming solutions will likely be located closer to a contraband device than a Wi-Fi hotspot. We seek comment on whether this power would be sufficient for jamming solutions that are mounted behind a concrete wall and designed to radiate through the wall into inmate living spaces or whether additional power should be permitted in such instances. To the extent that commenters contend that additional power should be permitted, we seek comment on the appropriate level of additional power and whether it should apply to all jamming solutions, recognizing that deployments must be customized to address the needs of each specific correctional facility.
+                </P>
+                <P>18. In contrast, we note that in some bands used for Wi-Fi, specifically the 5.25-5.35 GHz, 5.47-5.725 GHz, 6.425-6.525 GHz, and 6.875-7.125 GHz bands, the maximum radiated power under part 15 is lower than other bands accommodating Wi-Fi operations. In the 5.25-5.35 GHz and 5.47-5.725 GHz bands, this reduced power level equates to a maximum radiated power of 50 mW/MHz (17 dBm/MHz) EIRP, assuming a 20 megahertz channel bandwidth. The 6.425-6.525 GHz and 6.875-7.125 GHz bands also are subject to reduced power, with a maximum radiated power density of 5 dBm/MHz EIRP, though licensees are able to spread such power over significantly wider bandwidths, in some cases up to 320 megahertz wide channels. We seek comment, in the alternative, on whether to apply the corresponding lower radiated power limit (17 dBm/MHz EIRP) to jamming solutions operating in 5.25-5.35 GHz and 5.47-5.725 GHz bands, and 5 dBm/MHz EIRP for the 6.425-6.525 GHz and 6.875-7.125 GHz bands, or 17 dBm/MHz EIRP for all the bands. We seek comment on whether establishing lower limits in these bands, resulting in differing power levels across bands used for Wi-Fi applications, would unnecessarily complicate the design and deployment of jamming solutions. We seek comment on whether different power levels would have a material impact on the potential for authorized devices to receive harmful interference, given the requirement that jamming solutions need to limit emissions outside of jamming containment areas to ensure such a situation does not occur, as well as the differences in propagation and building penetration loss for various bands. We also seek comment on whether the existing peak and average power measurement techniques currently permitted for unlicensed devices should be applied to jamming solution transmitters. As jamming signals have unique characteristics that may be incompatible with existing measurement methods, we seek comment on whether more suitable techniques need to be developed in this context.</P>
+                <P>19. We seek comment on whether our proposed radiated PSD limit approach would be appropriate for jamming solutions to address contraband unlicensed devices or should the power limits more closely align with the part 15 rules which in some instances specify an output power and maximum antenna gain and in others specify only a maximum EIRP. We also seek comment on whether the proposed per megahertz PSD metric is compatible with narrowband sweeping signals that may be used by some jamming solutions. If not, parties should make and support specific alternative proposals. We seek comment on whether to establish a maximum total power limit across all bands where unlicensed devices are targeted, or whether a PSD limit would ensure that jamming solutions use reasonable power levels. We seek comment on the trade-offs associated with these approaches and whether there are other options that may be more appropriate. If commenters support alternate approaches, we seek comment on whether there are concerns that a jamming solution could deploy a high gain, narrow beam antenna, albeit with lower output power. We invite comment regarding whether such a deployment would pose additional risk of causing harmful interference to authorized users outside of jamming containment area(s).</P>
+                <P>
+                    20. The Commission's part 15 rules for unlicensed operation in Wi-Fi bands apply different power limits in certain bands depending on whether the device operates indoors or outdoors. We recognize that each jamming solution requires flexibility to custom engineer as necessary, and seek comment on whether jamming solution power limits should also vary across the unlicensed bands based on indoor/outdoor deployment scenarios. We are mindful that custom designed solutions will generally be deployed to use the minimum power necessary to achieve the desired goal, so as to minimize the impact on authorized devices outside of the jamming containment area(s). We also recognize that there are other licensed services in bands used for Wi-Fi (
+                    <E T="03">e.g.,</E>
+                     the 6 GHz band, which includes fixed point-to-point, broadcast auxiliary and temporary fixed news gathering operations, and the 5 GHz bands that accommodate federal radars in various locations), that have primary allocation status and are thus entitled to protection from harmful interference. Each jamming solutions deployment will therefore require careful engineering to ensure that it does not cause harmful interference to authorized users. We seek comment on whether this is the appropriate power limit for jamming solutions to effectively jam contraband wireless devices operating as part 15 devices in the bands discussed above. We also seek comment on whether the radiated power limit we propose should apply to each of the bands contained in mobile phones that are certified as unlicensed devices. If not, we seek comment on the power limit that should be applied in each applicable band. Commenters should provide a thorough justification and technical details for power limits suggested in the record.
+                </P>
+                <P>
+                    21. 
+                    <E T="03">Out-of-Band Emission Limits for Jamming Solutions that Target Unlicensed Devices.</E>
+                     We observe that the part 15 OOBE rules were created to accommodate a wide variety of devices, functions, and associated RF characteristics, and therefore vary depending on a number of factors, including the frequencies outside of the authorized channel on which the unwanted emissions fall, whether the device is indoors or outdoors, and whether the radiated power is measured as peak or average. We also recognize that part 15 devices are designed to communicate using techniques that may not be directly applicable to jamming signals, such as spread spectrum, frequency hopping or digital modulation.
+                </P>
+                <P>
+                    22. We propose that, for the 2.4 GHz, 5 GHz, and 6 GHz unlicensed bands, jamming solution emissions outside the authorized band of operation must be suppressed to a level of at least −27 dBm/MHz EIRP. This OOBE limit currently applies to unlicensed devices operating across the 5 GHz and 6 GHz bands used by Wi-Fi devices, with some exceptions. Regarding the 2.4 GHz band, 
+                    <PRTPAGE P="86125"/>
+                    the existing OOBE rule permits compliance with either a variable suppression requirement based upon in-band power, or a stringent limit of −41.3 dBm/MHz. Although the current variable OOBE rule is less restrictive than the −27 dBm/MHz we propose, depending on the radiated power used, we believe that, in this context, a fixed OOBE limit will provide regulatory certainty for designers of jamming solutions. Further, as jamming signals may take a variety of forms, application of a variable emission mask may have undetermined consequences. We believe the proposed OOBE limit is suitable for the extremely controlled environment of correctional facilities, with less need to account for the variety of Wi-Fi devices in the public domain. We seek comment on the proposed OOBE limit, including costs and benefits, and seek comment on whether this emission suppression level is appropriate for jamming part 15 unlicensed operations in the noted bands. We also seek comment on whether our assessment is correct that current part 15 OOBE limits, with stair step masks and differing suppression levels required based on indoor vs. outdoor usage and device type, would not be appropriate to apply to jamming solutions because of differences in signal characteristics.
+                </P>
+                <P>23. Recognizing that jamming signals may have to operate across multiple adjacent UNII bands, we believe applying a single OOBE is appropriate in this context, and that requiring licensees to meet differing emission limits for a range of adjacent bands, is unnecessarily complex. We seek comment on whether we should apply a less stringent emission mask in the 5.895-5.925 GHz band, used for cellular vehicle to everything (C-V2X) in vehicles and along roadways, for jamming solutions that are limited to controlled environments. If commenters believe our proposal does not afford adequate protection, we invite commenters to specify the appropriate OOBE limits for these solutions aimed at part 15 devices, and whether the limits should vary based upon indoor or outdoor applications, or if we should apply different emission limits based upon where the unwanted emission falls outside of its authorized band. As an alternative, we seek comment on whether the Commission's OOBE limit of 43+10log(P) (equating to −13 dBm), commonly applied in wireless radio services, would adequately protect authorized operations. Commenting parties should provide a detailed justification for any alternative proposal.</P>
+                <P>
+                    24. 
+                    <E T="03">Jamming Solutions in the 6 GHz Band.</E>
+                     We note that unlicensed operations in the 6 GHz band are subject to a range of additional Commission rules to promote sharing with fixed and broadcast auxiliary incumbent operations. In particular, standard power access point and fixed client devices must be equipped with geo-location capabilities and operations must comply with an automated frequency coordination system that can control the location, channels and power of the operating devices. We tentatively conclude that jamming solutions proposed for authorized operation in the 6 GHz band, pursuant to part 90, subpart Z of the Commission's rules, should not be required to meet similar requirements, because use of an automated coordination system is solely for the purpose of facilitating coordination among multiple users in the 6 GHz band, and is arguably inapplicable to jamming devices deployed as part of a jamming solution to 
+                    <E T="03">prevent</E>
+                     contraband wireless device communications in that band in a limited area. We seek comment on this tentative conclusion. In addition, we note that C-V2X, including vehicular safety messages, operates in the lower adjacent band to 6 GHz unlicensed devices. As jamming signals under our framework are not permitted to cause harmful interference beyond the jamming containment area, we do not believe that C-V2X operations, even on roadways near correctional facilities, would be affected by jamming solutions. We seek comment, however, on whether additional protections are necessary in this context. We also seek comment on whether there are special considerations present in the 6 GHz band, including the presence of C-V2X, that support limiting jamming solutions in that band to indoor use, or alternatively only permitting outdoor use in a portion of the band.
+                </P>
+                <P>
+                    25. 
+                    <E T="03">Other Bands that Support Unlicensed Operations.</E>
+                     The record reflects that contraband wireless devices (
+                    <E T="03">i.e.,</E>
+                     mobile phones) are operating in the 2.4 GHz, 5 GHz, and 6 GHz bands with Wi-Fi calling and messaging features, and we therefore propose and seek further comment on technical parameters relating to those bands. We also seek comment on the extent to which contraband wireless devices are being used in correctional facilities that are operating in other bands on an unlicensed basis under part 15, for example, the 902-928 MHz band, the 60 GHz band (57-71 GHz), and the 90 GHz band (92-95 GHz). We seek to further develop the overall record on the types of devices used by inmates for communications, on what frequency bands, and on the appropriate technical limits to adopt, if jamming solutions were extended to such bands. In this context, we also seek comment on the pre-operational testing process, including the parties that should be involved, and on appropriate interference resolution procedures.
+                </P>
+                <P>
+                    26. 
+                    <E T="03">RF Exposure.</E>
+                     Similar to other bands in which jamming solutions operate, we propose that jamming solutions targeting part 15 devices should be subject to the radio frequency radiation exposure requirements specified in §§ 1.1307(b), 1.1310, 2.1091, and 2.1093 of the Commission's rules. We seek comment on this proposal and whether other rules applicable to part 15 devices should also be applicable to jamming solutions that operate in those bands.
+                </P>
+                <HD SOURCE="HD2">B. Satellite Operations Under Part 100</HD>
+                <P>
+                    27. In the 
+                    <E T="03">Third FNPRM,</E>
+                     the Commission sought comment on whether we should expand our deauthorization approach to enable jamming solutions that might address contraband wireless devices using part 25 satellite communications spectrum. The Commission asked whether devices operating under part 25—not covered by the deauthorization rule—are a substantial problem in correctional facilities, and whether there are technologies that can block part 25 authorized transmissions. The Commission also sought comment on the appropriate framework by which to authorize those technologies, and whether any of those technologies include functions that enable network connections for authorized devices that might be located in a correctional facility. Regarding interference protection, the Commission asked how these technologies can protect other satellite services, including international satellite systems, from harmful interference. Finally, assuming the deauthorization of contraband wireless device satellite communications authorized under part 25, the Commission sought comment on the appropriate approach to authorizing jamming solutions in the relevant bands. We seek further comment on these issues. As stated, in the 
+                    <E T="03">Space Modernization R&amp;O,</E>
+                     the Commission reformed space and earth station licensing and operating rules by replacing part 25 with new part 100 rules. The part 100 rules introduce changes to earth station licensing, and we seek comment on the implications of 
+                    <PRTPAGE P="86126"/>
+                    these rules in the context of the deauthorization of contraband wireless devices in correctional facilities.
+                </P>
+                <P>28. The record reflects limited comment regarding the scope of inmate use of contraband devices operating on part 100 spectrum. We seek to avoid creating spectrum loopholes for inmates to exploit and find it appropriate to develop a robust record on contraband device communications through satellites. We therefore seek further comment on these issues, including the prevalence of satellite communications usage by inmates and current DOC efforts to document and deter any such usage. We ask commenters to specifically describe the nature of the problem and the types of devices inmates are using to communicate via satellite. We seek comment on where inmates are using these devices, such as indoors or in outdoor spaces. We also seek comment on whether the devices are primarily satellite phones or devices using direct-to-device (D2D) technology. We seek comment on whether there is evidence of other types of terminals operating as a contraband device on satellite frequencies.</P>
+                <P>
+                    29. We also seek further comment regarding the appropriate means to deauthorize the use of contraband wireless devices using satellite networks. In the 
+                    <E T="03">Third FNPRM,</E>
+                     the Commission pointed to Supplemental Coverage from Space (SCS) and the ancillary terrestrial component (ATC) of Mobile Satellite Service (MSS) as examples of spectrum that would not be affected by our amendment to § 1.903 (
+                    <E T="03">i.e.,</E>
+                     our deauthorization rule). We seek additional comment on the current or anticipated use of wireless services provided using SCS and MSS (including ATC) in correctional facilities. SCS bands include certain spectrum bands allocated and licensed exclusively on a terrestrial basis to enable transmissions from space stations to end-user devices. We seek comment generally on how to extend our regulatory framework to address contraband device communications via satellite. We also seek comment on the potential implications of the Commission's Unleashing Licensed Spectrum for direct-to-device Notice of Proposed Rulemaking, adopted in October 2026, which proposes to expand the number of bands available for D2D service and introduces a flexible framework to enable terrestrial, satellite, and hybrid service in a wide range of spectrum bands. We seek comment on how such devices might be deauthorized in this context, and how best to authorize jamming solutions to address this issue.
+                </P>
+                <P>30. Under the part 100 approach, MSS handset portable devices, terrestrial mobile handset devices acting as earth stations, and hybrid terrestrial/earth station handset devices in certain circumstances are authorized under a license by rule framework. These handset portable devices may communicate with a space station or satellite without the need for a separate earth station license or authorization so long as they meet specified requirements. Devices operating under SCS rules and terrestrial mobile handset devices acting as earth stations, using frequencies allocated primarily for terrestrial wireless services, are also licensed by rule so long as the devices show compliance with at least one of either part 22, 24, or 27 rules to provide SCS within the technical parameters and provisions associated with the device certification, and the device certification shows compliance with the licensed parameters of the terrestrial wireless license(s) and at least one of either part 22, 24, or 27. Given this license by rule framework, we seek comment on the appropriate deauthorization approach to permit jamming operations, consistent with section 333 of the Act, to combat contraband wireless devices operating as earth stations pursuant to SCS authority. We seek comment on whether we should amend the earth station licensing rule to exclude contraband wireless devices from the license by rule framework. Under this approach, similar to the deauthorization approach adopted in the Third Report and Order, contraband wireless devices in correctional facilities where a jamming solution is authorized and deemed contraband through a federal, state, or local law, or a correctional facility rule, regulation, or policy that prohibits the possession or operation of contraband wireless devices, would not be licensed by rule and would therefore not be authorized to communicate with satellites on terrestrial bands. We also seek comment on whether there are other approaches that we should consider.</P>
+                <P>31. With regard to the Commission's authority to authorize jamming of satellite communications, Public Knowledge argues that the same statutory arguments (including MQD concerns) it raises with regard to authorizing jamming on commercial spectrum apply to satellite spectrum as well. SIA notes that 18 U.S.C. 1367(a) prohibits causing interference to non-government satellite transmissions without the authority of the satellite operator. As described above, we believe that authorizing jamming solutions in correctional facilities does not rise to the level of economic or political importance that requires application of the MQD. With respect to 18 U.S.C. 1367, we recognize that there are limited circumstances under which intentional interference with authorized satellite operations is permitted. We seek comment generally on our legal authority to authorize jamming solutions addressing satellite transmissions to contraband wireless devices. We also seek comment on whether congressional action is required to create an exemption for interference with satellite transmissions to contraband wireless devices in correctional facilities.</P>
+                <P>
+                    32. The record also reflects concern about potential interference from jamming solutions using satellite spectrum to authorized users of the spectrum. We seek comment on the specific technical requirements that should apply to jamming solutions intended to prevent contraband wireless device use on satellite spectrum to minimize the risk of harmful interference to authorized communications. We seek further comment on whether additional rules are required for jamming solutions directed at devices using part 100 satellite spectrum. To ensure that jamming solutions adequately protect authorized incumbent users operating on such spectrum from harmful interference, we seek comment on whether and how technical requirements and safeguards might differ from the rules adopted in the Third Report and Order. In addition to the commercial mobile broadband service bands on which we authorize jamming solutions today, we seek comment on the specific additional bands used for satellite communications on which we should authorize jamming solutions. For instance, we seek comment on whether to authorize jamming solutions for all spectrum bands used for satellite communications, or whether to authorize jamming solutions only on specified MSS bands. We seek comment on the technical rules that should be implemented to limit the effects of satellite jamming solutions on satellite communications in areas adjacent to correctional facilities, where devices are authorized. Commenters should explain whether jamming solution operators should be required to meet specific interference protection obligations and specify the parameters necessary to protect against harmful interference to authorized users of satellite spectrum 
+                    <PRTPAGE P="86127"/>
+                    bands. We seek comment on whether it is viable to only jam the downlink portion of satellite bands that provide service to contraband devices, or whether time division duplexing technology is prevalent or emerging in satellite-to-consumer services. We also seek comment on whether jamming solution operators in satellite bands should be required to meet specific interference protection obligations and invite comment on the parameters that are necessary to protect against harmful interference, such as EIRP, PSD, and/or elevation mask. We seek comment on the appropriate technical requirements for potential satellite jamming solutions, including costs and benefits.
+                </P>
+                <HD SOURCE="HD2">C. Additional Safeguards for Jamming Solutions</HD>
+                <P>33. To further facilitate effective jamming solutions and to reduce the risk of causing harmful interference to authorized users, we seek comment on whether to require wireless providers to coordinate technical changes with overlay licensees at correctional facilities where a jamming solution is deployed. Such a coordination requirement could ensure that any changes are made in harmony with the continuous operation of a jamming solution and could further minimize the risk of harmful interference outside of the jamming containment area at a correctional facility. We seek comment on the extent to which such an approach would promote the contained operation of jamming solutions. We seek comment on the timing and duration of coordination, so as to facilitate efficient network adjustments and decrease the risk of harmful interference. We also seek comment on the extent to which the Commission should specify details of the coordination process. We seek comment on this potential additional safeguard and its implications.</P>
+                <P>34. The record reflects that jamming solutions are dependent on local RF conditions, and can be more effective if deployed in weaker wireless provider signal strength environments. Accordingly, we also seek comment on whether to apply to wireless providers a signal strength limit surrounding correctional facilities with deployed jamming solutions. Such an approach could result in jamming solutions requiring less radiated power to operate effectively, and could reduce the potential for negative impacts outside of the jamming containment area. We seek comment on what signal level limits would be appropriate in this context, and in what instances a wireless provider should be required to reduce signal levels surrounding a correctional facility. We also seek comment on whether a signal strength limit should be required only at correctional facilities located in rural areas. Commenters that favor an approach that would impose varying signal strength levels across different locales and RF environments should include technical analysis supporting their preferred solution.</P>
+                <P>35. Separately, we seek comment on whether we should consider adopting additional safeguards, for example whether and under what circumstances it might be appropriate to require re-testing of deployed jamming solutions. We also seek comment on whether to adopt additional compliance or monitoring obligations on lessees and licensees of jamming solutions to reduce the risk of harmful interference to authorized users outside of the jamming containment area, including vital public safety operations. We note that, in addition to FirstNet operations on Band 14, public safety agencies operate across various spectrum bands on Land Mobile Radio (LMR) systems. In the Third Report and Order, the Commission adopts rules implementing a regulatory framework authorizing jamming solutions on certain spectrum bands in correctional facilities, while subjecting the licensee or lessee to strict testing requirements and technical safeguards to ensure that jamming solutions do not cause harmful interference outside of the jamming containment areas. We seek comment on whether there are additional protections, beyond those adopted in the Third Report and Order, that we should consider to specifically protect authorized public safety communications operating on LMR systems. If additional protections are warranted, we seek comment on the types of additional protections that would be effective in this regard. We seek comment on whether we should consider specific additional compliance or monitoring obligations to ensure that public safety communications are protected outside of the jamming containment areas. Commenters seeking further safeguards should address the need for enhanced measures beyond the testing requirements, network monitoring requirement, interference resolution procedures, and annual certification rule adopted in the Third Report and Order, and why any suggested measures would further our goal of preventing harmful interference to authorized users, particularly public safety, from the operation of jamming solutions in correctional facilities.</P>
+                <HD SOURCE="HD2">D. Quiet Zones</HD>
+                <P>
+                    36. In the Third Report and Order, the Commission notes that it has, throughout this proceeding, maintained a policy of technology neutrality by seeking comment on a range of interdiction solutions in an effort to provide additional tools to the corrections community to combat contraband wireless devices in correctional facilities. The Commission sought comment in the 
+                    <E T="03">Third FNPRM</E>
+                     on whether it could support the development of other device-based interdiction solutions such as geofencing or beacon technology. The Commission also asked generally whether there are other technologies, beyond those identified as “handset-centric,” that could be used to combat contraband devices in correctional facilities. Although we decline at this time to adopt rules or other regulatory changes to support other interdiction technologies, in this Fourth FNPRM, we seek to refresh the record on the concept of establishing “quiet zones” in and around correctional facilities, which the Commission has previously raised in this proceeding.
+                </P>
+                <P>37. The Commission has described “quiet zones” in the correctional facility context as areas in and around correctional facilities in which wireless communications are not authorized such that contraband wireless devices in the area would not receive service from a wireless provider. While some commenters in this proceeding support the concept of quiet zones, others have argued that quiet zones—or “dead zones”—are infeasible to engineer without disrupting authorized users, costly, or otherwise not a complete solution. We seek updated comment on whether there have been technological advancements in the wireless providers' network engineering such that today it may be more feasible to precisely define quiet zones in and around correctional facilities. We seek comment on the complexities involved in wireless provider engineering of quiet zones surrounding correctional facilities. We seek comment on whether such an approach would nonetheless allow inmates to continue to use the features of contraband wireless devices in some capacity. As an alternative to mandating quiet zones in this context, we seek comment on whether there are other ways in which the Commission could support voluntary wireless provider action to implement quiet zones.</P>
+                <P>
+                    38. We also seek comment on the appropriate technical criteria to use to define a quiet zone (
+                    <E T="03">e.g.,</E>
+                     field strength limit). We seek comment on how the adoption of technical parameters would affect network design to provide service in areas located outside the quiet zone. Beyond the geographical location of the 
+                    <PRTPAGE P="86128"/>
+                    correctional facility, we seek comment on whether we should consider other features of correctional facilities in determining the parameters of quiet zones. We also seek comment on whether additional safeguards are required to ensure that authorized users outside of the quiet zones would not experience harmful interference. We seek specific comment on the costs and benefits of establishing quiet zones in and around correctional facilities, including experience in other contexts and technical analyses.
+                </P>
+                <HD SOURCE="HD1">Initial Regulatory Flexibility Analysis</HD>
+                <P>
+                    39. As required by the Regulatory Flexibility Act of 1980, as amended (RFA), the Federal Communications Commission (Commission) has prepared this Initial Regulatory Flexibility Analysis (IRFA) of the policies and rules proposed in the Fourth Further Notice of Proposed Rulemaking (
+                    <E T="03">Fourth FNPRM</E>
+                    ) assessing the possible significant economic impact on a substantial number of small entities. The Commission requests written public comments on this IRFA. Comments must be identified as responses to the IRFA and must be filed by the deadlines for comments specified on the first page of the 
+                    <E T="03">Fourth FNPRM.</E>
+                     The Commission will send a copy of the 
+                    <E T="03">Fourth FNPRM,</E>
+                     including this IRFA, to the Chief Counsel for the Small Business Administration (SBA) Office of Advocacy. In addition, the 
+                    <E T="03">Fourth FNPRM</E>
+                     and IRFA (or summaries thereof) will be published in the 
+                    <E T="04">Federal Register</E>
+                    .
+                </P>
+                <HD SOURCE="HD2">A. Need for, and Objectives of, the Proposed Rules</HD>
+                <P>40. In the Third Report and Order, we adopt rules to authorize non-federal operation of RF jamming solutions to provide the corrections community an additional tool to address the public safety challenges associated with contraband device usage in correctional facilities. The regulatory framework permits jamming solutions through a revision of § 1.903 of our rules, which only applies to fixed and mobile stations in the Wireless Radio Service (WRS). This approach does not affect the authority of wireless devices using unlicensed Wi-Fi or other part 15 spectrum, or those using spectrum separately licensed for satellite communications under part 100 of the Commission's rules. Accordingly, we propose and seek further comment on an approach that expands our adopted framework to unlicensed part 15 operations consistent with section 333 of the Act. We also seek additional comment on the scope of inmate use of contraband wireless devices communicating via satellite networks and an appropriate means to authorize jamming of satellite communications. Finally, we seek comment on additional safeguards for jamming solution deployments, as well as an approach whereby the Commission would establish “quiet zones” in and around certain correctional facilities.</P>
+                <P>
+                    41. Commenters in response to the 
+                    <E T="03">Third FNPRM</E>
+                     indicated that inmates are exploiting unlicensed spectrum for contraband wireless device use, including use of Wi-Fi and Bluetooth. Other commenters claimed that unlicensed spectrum use is not a problem where commercial spectrum is jammed because there would be no functional devices connected to networks available for tethering and because the use of Wi-Fi is under the control of correctional facilities. The 
+                    <E T="03">Fourth FNPRM</E>
+                     seeks comment on these assertions, including the extent to which inmates are using unlicensed spectrum to communicate with contraband wireless devices.
+                </P>
+                <P>
+                    42. The 
+                    <E T="03">Fourth FNPRM</E>
+                     ultimately seeks to avoid creating loopholes that inmates could exploit to perpetuate contraband wireless device use. If inmates can circumvent jamming solutions by using unlicensed spectrum, then jamming could become less effective. We therefore seek additional comment on the scope of the problem of contraband devices operating on unlicensed spectrum and propose a framework to authorize jamming of unlicensed operations under part 15 to address potential gaps. We propose to deauthorize contraband part 15 devices by amending 47 CFR 15.1 to indicate that, where an intentional or unintentional radiator meets the definition of a contraband wireless device in § 1.9003 of the Commission's rules (
+                    <E T="03">i.e.,</E>
+                     where possession or operation within a correctional facility is prohibited by federal, state, or local law, or a correctional facility rule, regulation, or policy) and is located in a correctional facility where a jamming solution is authorized, operation of such devices is not permitted and therefore they may be subject to jamming solutions consistent with section 333 of the Act.
+                </P>
+                <P>43. We propose that, to receive authorization for a jamming solution in a correctional facility intended to prevent unlicensed contraband wireless device use, a solutions provider must obtain a part 90 overlay license and fully comply with the adopted part 90 rules governing proof of concept testing, overlay license application requirements, and core technical rules and safeguards, in the same manner as applicants seeking to deploy jamming solutions on licensed commercial spectrum. We propose to license jamming solutions for operation on the following bands currently available for part 15 unlicensed operation: 2400-2483.5 MHz, 5150-5250 MHz, 5250-5350 MHz, 5470-5725 MHz, 5725-5850 MHz, 5850-5895 MHz, 5925-6425 MHz, 6425-6525 MHz, 6525-6875 MHz, and 6875-7125 MHz.</P>
+                <P>
+                    44. The 
+                    <E T="03">Fourth FNPRM</E>
+                     also seeks further comment on the authorization of jamming solutions to address contraband wireless devices using satellite networks. In the 
+                    <E T="03">Third FNPRM,</E>
+                     the Commission sought comment on the extent of the problem of contraband wireless devices using satellite communications and on approaches to authorizing jamming solutions to address the potential problem. Satellite communications are not included in the framework adopted in the Third Report and Order, and the Commission therefore seeks further comment to develop the record on these issues. We seek further comment on the extent to which inmates use satellite networks to communicate with contraband wireless devices and on the appropriate approach to authorizing jamming solutions in the relevant bands. In addition, we seek comment on the implications of the Commission's 
+                    <E T="03">Space Modernization R&amp;O</E>
+                     on potential jamming solutions and the deauthorization of contraband wireless devices in correctional facilities. In the 
+                    <E T="03">Space Modernization R&amp;O,</E>
+                     the Commission reformed space and earth station licensing and operating rules by replacing part 25 with new part 100 rules. We seek further comment regarding the appropriate means to deauthorize the use of contraband wireless devices using satellite networks in light of the new part 100 rules, including those operating using Mobile Satellite Service (MSS) spectrum and operating under the Commission's current Supplemental Coverage from Space (SCS) rules. We note that the Commission is exploring changes to the SCS framework to modernize the rules and promote D2D connectivity, recognizing the convergence of terrestrial- and satellite-based networks. The issues discussed in the 
+                    <E T="03">Fourth FNPRM</E>
+                     are generally applicable to the current MSS and SCS rules, as well as the rules being considered in the ongoing SCS proceeding. The 
+                    <E T="03">Fourth FNPRM</E>
+                     also seeks comment on whether and how technical requirements and safeguards might differ from the rules adopted in the Third Report and Order 
+                    <PRTPAGE P="86129"/>
+                    to ensure that jamming solutions adequately protect authorized incumbent users from harmful interference.
+                </P>
+                <P>
+                    45. Finally, the 
+                    <E T="03">Fourth FNPRM</E>
+                     seeks comment on additional safeguards for the deployment of jamming solutions, as well as an approach that would establish “quiet zones” in and around certain correctional facilities. The additional safeguards, including a requirement that wireless providers coordinate technical changes with overlay licensees at correctional facilities where a jamming solution is deployed and a requirement that wireless providers reduce signal strength levels surrounding correctional facilities, could serve to facilitate effective jamming solutions and reduce the risk of causing harmful interference to authorized users. The 
+                    <E T="03">Fourth FNPRM</E>
+                     also seeks comment on additional compliance or monitoring obligations on lessees and licensees of jamming solutions to reduce the risk of harmful interference to authorized users outside of the jamming containment area, including authorized communications using Land Mobile Radio systems to support vital public safety operations. An approach whereby the Commission establishes “quiet zones” in and around certain correctional facilities could further advance our policy of technological neutrality, providing another solution to the issue of contraband wireless device use in correctional facilities.
+                </P>
+                <HD SOURCE="HD2">B. Legal Basis</HD>
+                <P>46. The proposed action is authorized pursuant to §§ 1, 2, 4(i), 4(j), 301, 302, 303, 307-310, 319, 324, and 332 of the Communications Act of 1934, as amended, 47 U.S.C. 151, 152, 154(i), 154(j), 301, 302a, 303, 307-310, 319, 324, and 332.</P>
+                <HD SOURCE="HD2">C. Description and Estimate of the Number of Small Entities to Which the Proposed Rules Will Apply</HD>
+                <P>47. The RFA directs agencies to provide a description of and, where feasible, an estimate of the number of small entities that may be affected by the proposed rules, if adopted. The RFA generally defines the term “small entity” as having the same meaning as the terms “small business,” “small organization,” and “small governmental jurisdiction.” In addition, the term “small business” has the same meaning as the term “small business concern” under the Small Business Act. A “small business concern” is one which: (1) is independently owned and operated; (2) is not dominant in its field of operation; and (3) satisfies any additional criteria established by the SBA. The SBA establishes small business size standards that agencies are required to use when promulgating regulations relating to small businesses; agencies may establish alternative size standards for use in such programs, but must consult and obtain approval from SBA before doing so.</P>
+                <P>48. Our actions, over time, may affect small entities that are not easily categorized at present. We therefore describe three broad groups of small entities that could be directly affected by our actions. In general, a small business is an independent business having fewer than 500 employees. These types of small businesses represent 99.9% of all businesses in the United States, which translates to 34.75 million businesses. Next, “small organizations” are not-for-profit enterprises that are independently owned and operated and not dominant in their field. While we do not have data regarding the number of non-profits that meet that criteria, over 99 percent of nonprofits have fewer than 500 employees. Finally, “small governmental jurisdictions” are defined as cities, counties, towns, townships, villages, school districts, or special districts with populations of less than fifty thousand. Based on the 2022 U.S. Census of Governments data, we estimate that at least 48,724 out of 90,835 local government jurisdictions have a population of less than 50,000.</P>
+                <P>
+                    49. The rules proposed in the 
+                    <E T="03">Fourth FNPRM</E>
+                     will apply to small entities in the industries identified in the chart below by their six-digit North American Industry Classification System (NAICS) codes and corresponding SBA size standard. Where available, we also provide additional information regarding the number of potentially affected entities in the industries identified below.
+                </P>
+                <GPOTABLE COLS="6" OPTS="L2,nj,i1" CDEF="s50,15,r50,15,15,15">
+                    <TTITLE>Table 1—2022 U.S. Census Bureau Data by NAICS Code</TTITLE>
+                    <BOXHD>
+                        <CHED H="1">
+                            Regulated Industry (footnotes specify potentially affected entities within a regulated industry where
+                            <LI>applicable)</LI>
+                        </CHED>
+                        <CHED H="1">NAICS code</CHED>
+                        <CHED H="1">SBA size standard</CHED>
+                        <CHED H="1">Total firms</CHED>
+                        <CHED H="1">Total small firms</CHED>
+                        <CHED H="1">Percentage of small firms</CHED>
+                    </BOXHD>
+                    <ROW>
+                        <ENT I="01">Radio and Television Broadcasting and Wireless Communications Equip Manufacturing</ENT>
+                        <ENT>334220</ENT>
+                        <ENT>1,250 employees</ENT>
+                        <ENT>155</ENT>
+                        <ENT>136</ENT>
+                        <ENT>87.74</ENT>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">Other Communications Equipment Manufacturing</ENT>
+                        <ENT>334290</ENT>
+                        <ENT>800 employees</ENT>
+                        <ENT>310</ENT>
+                        <ENT>294</ENT>
+                        <ENT>94.84</ENT>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">Wireless Telecommunications Carriers (except Satellite)</ENT>
+                        <ENT>517112</ENT>
+                        <ENT>1,500 employees</ENT>
+                        <ENT>1,184</ENT>
+                        <ENT>1,081</ENT>
+                        <ENT>91.30</ENT>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">Telecommunications Resellers</ENT>
+                        <ENT>517121</ENT>
+                        <ENT>1,500 employees</ENT>
+                        <ENT>955</ENT>
+                        <ENT>847</ENT>
+                        <ENT>88.69</ENT>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">Satellite Telecommunications</ENT>
+                        <ENT>517410</ENT>
+                        <ENT>$44 million</ENT>
+                        <ENT>332</ENT>
+                        <ENT>195</ENT>
+                        <ENT>58.73</ENT>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">All Other Telecommunications</ENT>
+                        <ENT>517810</ENT>
+                        <ENT>$40 million</ENT>
+                        <ENT>1,673</ENT>
+                        <ENT>1,007</ENT>
+                        <ENT>60.19</ENT>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">Engineering Services</ENT>
+                        <ENT>541330</ENT>
+                        <ENT>$25.5 million</ENT>
+                        <ENT>47,367</ENT>
+                        <ENT>37,363</ENT>
+                        <ENT>78.88</ENT>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">Facilities Support Service</ENT>
+                        <ENT>561210</ENT>
+                        <ENT>$47 million</ENT>
+                        <ENT>2,941</ENT>
+                        <ENT>2,402</ENT>
+                        <ENT>81.67</ENT>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">Security Guards and Patrol Services</ENT>
+                        <ENT>561612</ENT>
+                        <ENT>$29 million</ENT>
+                        <ENT>7,676</ENT>
+                        <ENT>6,052</ENT>
+                        <ENT>78.84</ENT>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">All Other Support Services</ENT>
+                        <ENT>561990</ENT>
+                        <ENT>$16.5 million</ENT>
+                        <ENT>10,554</ENT>
+                        <ENT>7,571</ENT>
+                        <ENT>71.74</ENT>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">Correctional Institutions</ENT>
+                        <ENT>922140</ENT>
+                        <ENT>499 prisoners</ENT>
+                        <ENT>1,677</ENT>
+                        <ENT>813</ENT>
+                        <ENT>48.48</ENT>
+                    </ROW>
+                </GPOTABLE>
+                <PRTPAGE P="86130"/>
+                <GPOTABLE COLS="4" OPTS="L2,nj,i1" CDEF="s50,12,12,12">
+                    <TTITLE>Table 2—Telecommunications Service Provider Data</TTITLE>
+                    <BOXHD>
+                        <CHED H="1">
+                            2025 Universal service monitoring report telecommunications service provider data
+                            <LI>(Data as of December 2024)</LI>
+                        </CHED>
+                        <CHED H="1">
+                            SBA size standard
+                            <LI>(1500 employees)</LI>
+                        </CHED>
+                        <CHED H="2">Affected Entity</CHED>
+                        <CHED H="2">Total number of FCC form 499A filers</CHED>
+                        <CHED H="2">Small firms</CHED>
+                        <CHED H="2">Percentage of small entities</CHED>
+                    </BOXHD>
+                    <ROW>
+                        <ENT I="01">Toll Resellers</ENT>
+                        <ENT>402</ENT>
+                        <ENT>388</ENT>
+                        <ENT>96.52</ENT>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">Wireless Telecommunications Carriers (except Satellite)</ENT>
+                        <ENT>608</ENT>
+                        <ENT>522</ENT>
+                        <ENT>85.86</ENT>
+                    </ROW>
+                </GPOTABLE>
+                <HD SOURCE="HD2">D. Description of Economic Impact and Projected Reporting, Recordkeeping, and Other Compliance Requirements for Small Entities</HD>
+                <P>50. The RFA directs agencies to describe the economic impact of proposed rules on small entities, as well as projected reporting, recordkeeping and other compliance requirements, including an estimate of the classes of small entities which will be subject to the requirements and the type of professional skills necessary for preparation of the report or record.</P>
+                <P>
+                    51. The proposed changes in the 
+                    <E T="03">Fourth FNPRM,</E>
+                     if adopted, may require small entities to hire attorneys, engineers, consultants, or other professionals to comply. Although the Commission cannot quantify the cost of compliance at this time, the proposed rule changes are similar to existing licensing and authorization processes, and small entities familiar with the Commission's existing rules may already have processes and procedures in place to facilitate compliance. We also anticipate that the comments we receive from small and other entities will assist the Commission in identifying and evaluating the extent of potential burdens on small entities, including compliance costs and other economic or administrative burdens that may result from the inquiries we make in the 
+                    <E T="03">Fourth FNPRM.</E>
+                </P>
+                <P>
+                    52. In the 
+                    <E T="03">Fourth FNPRM,</E>
+                     the Commission proposes to amend part 15 of the Commission's rules to permit operation of jamming solutions on certain part 15 spectrum bands. We propose to require a Commission license under the new part 90 overlay licensing rules for jamming of part 15 unlicensed spectrum in correctional facilities. The part 1 leasing approach to authorizing jamming solutions, available in licensed commercial wireless bands as reflected in part 90, would not be an option for an applicant seeking an authorization to operate a jamming solution in a correctional facility on unlicensed part 15 spectrum. Applicants seeking authorization for a jamming solution in a correctional facility must apply for an overlay license under our new part 90 rules adopted in the Third Report and Order. We further propose and seek comment on requiring applicants seeking a part 90 overlay authorization to operate jamming solutions on part 15 unlicensed spectrum to include in their application a certification that they have entered into a contract that requires the solutions provider to block or otherwise deny access to unlicensed part 15 transmissions.
+                </P>
+                <P>
+                    53. The 
+                    <E T="03">Fourth FNPRM</E>
+                     proposes technical rules for jamming solutions on unlicensed spectrum, including power limits and out-of-band emissions (OOBE) limits. Specifically, the Commission proposes to apply radiated PSD limits for jamming solutions in unlicensed bands that correspond with the power limits typically used for part 15 Wi-Fi operations. The proposed PSD limits are equivalent, on a per megahertz basis, to those of a Wi-Fi transmitter operating at a typical bandwidth at maximum power. We seek comment on this approach, and on whether jamming solution power limits should also vary across the unlicensed bands based on indoor/outdoor deployment scenarios. With respect to OOBE limits, the Commission proposes that for the 2.4 GHz, 5 GHz and 6 GHz unlicensed bands, jamming solution emissions outside the authorized band of operation must be suppressed to a level of at least -27 dBm/MHz EIRP. While this limit is more restrictive than the current variable OOBE rule, we believe that a fixed OOBE limit in this context will provide regulatory certainty for designers of jamming solutions. We seek comment on this approach to establishing an OOBE limit. Similar to other bands in which jamming solutions operate, we also propose that jamming solutions operating in part 15 bands should be subject to the radio frequency radiation exposure requirements specified in §§ 1.1307(b), 1.1310, 2.1091, and 2.1093 of the Commission's rules and seek comment on this proposal.
+                </P>
+                <P>54. We also seek comment on the extent to which contraband wireless devices are operating in other unlicensed bands, beyond the 2.4 GHz, 5 GHz and 6 GHz unlicensed bands and whether there is any evidence that contraband wireless device use might expand to other unlicensed bands in the future. We encourage commenters supporting further expansion of jamming solutions to additional unlicensed bands to specify appropriate technical limits sought for each subject band. We similarly seek comment on authorizing the jamming of communications between satellite and contraband wireless devices and seek comment on any specific technical limits and requirements in that context.</P>
+                <P>
+                    55. We seek comment on additional matters related to facilitating effective jamming solutions and combatting contraband wireless devices in correctional facilities. The 
+                    <E T="03">Fourth FNPRM</E>
+                     seeks comment on prohibiting wireless providers from increasing or decreasing the power level or making other adjustments at a transmitter site within 15 miles of a correctional facility where a jamming system is deployed without prior coordination with the correctional facility. We also seek comment on the alternative approach of applying a signal strength limit surrounding correctional facilities that is substantially lower than the level wireless providers currently afford commercial customers. We seek comment on additional compliance or monitoring obligations on lessees and licensees of jamming solutions, as well, to reduce the risk of harmful interference to authorized users outside of the jamming containment area. Finally, we seek comment on whether the Commission should establish “quiet zones” in and around certain correctional facilities. In these areas, wireless communications would not be authorized to provide signal coverage, such that devices in the area would not receive service from a wireless provider.
+                </P>
+                <P>
+                    56. We encourage small and other entities, including correctional facilities, solutions providers, and providers of wireless services, to comment on any potential regulatory burdens or costs incurred in connection with these proposals, if adopted. We also encourage suggestions from small and 
+                    <PRTPAGE P="86131"/>
+                    other entities on ways in which the Commission may minimize any additional reporting, recordkeeping, or other compliance requirements for small entities, while ensuring that all parties meet the desired goals of providing an additional tool to address contraband wireless device use.
+                </P>
+                <P>
+                    57. We expect the information received in comments, including, where requested, costs and benefit analyses, to help the Commission identify and evaluate relevant compliance matters for small entities, including compliance costs and other burdens that may result if the proposals and associated requirements discussed in the 
+                    <E T="03">Fourth FNPRM</E>
+                     are adopted.
+                </P>
+                <HD SOURCE="HD2">E. Discussion of Significant Alternatives Considered That Minimize the Significant Economic Impact on Small Entities</HD>
+                <P>58. The RFA directs agencies to provide a description of any significant alternatives to the proposed rules that would accomplish the stated objectives of applicable statutes, and minimize any significant economic impact on small entities. The discussion is required to include alternatives such as: “(1) the establishment of differing compliance or reporting requirements or timetables that take into account the resources available to small entities; (2) the clarification, consolidation, or simplification of compliance and reporting requirements under the rule for such small entities; (3) the use of performance rather than design standards; and (4) an exemption from coverage of the rule, or any part thereof, for such small entities.”</P>
+                <P>
+                    59. In developing the proposals outlined in the 
+                    <E T="03">Fourth FNPRM,</E>
+                     the Commission considered the impact of its proposals on small entities, if adopted. We expect that the impact of the proposals will be consistent with those of the rules adopted in the Third Report and Order, since the proposed framework largely aligns with the regulatory framework adopted to permit jamming of WRS bands. For example, if the proposal to permit jamming of part 15 operations using contraband wireless devices in correctional facilities is adopted, we propose that overlay license applicants can apply for whichever spectrum bands they seek authority to jam, including a mix of licensed bands and bands currently used for unlicensed operations. This approach ensures administrative efficiency and reduces regulatory burdens on small and other entities that seek to provide jamming solutions. By adopting a framework that is consistent with the approach in the WRS context, small entities, including solutions providers and departments of correction, will already be familiar with the processes, minimizing the economic impact on such entities.
+                </P>
+                <P>
+                    60. In the 
+                    <E T="03">Fourth FNPRM,</E>
+                     the Commission also considers and seeks comment on alternative approaches, including associated costs and benefits. For example, we seek comment on whether there are other preferred alternatives to license jamming operations on unlicensed bands, including specific changes that would be required to our part 15 rules and the part 90 rules adopted in the Third Report and Order. In addition, the Commission seeks comment on technical limits and requirements for the authorization of jamming solutions in correctional facilities for both unlicensed operations under part 15 and satellite communications, including alternatives to the proposals in the 
+                    <E T="03">Fourth FNPRM.</E>
+                     By seeking comment on these issues and the public interest concerns relevant to the proposals, the Commission will obtain the information required to consider the most appropriate approach to authorizing jamming of contraband wireless devices operating in unlicensed bands and using satellite communications.
+                </P>
+                <P>
+                    61. The Commission expects to more fully consider the economic impact and alternatives for small entities following the review of comments and costs and benefits analyses filed in response to the 
+                    <E T="03">Fourth FNPRM.</E>
+                     Alternative proposals and approaches from commenters could also help the Commission further minimize the economic impact on small entities. The Commission's evaluation of this information will shape the final alternatives it considers, the final conclusions it reaches, and any final actions it ultimately takes in this proceeding to minimize any significant economic impact of its actions on small entities.
+                </P>
+                <HD SOURCE="HD2">F. Federal Rules That May Duplicate, Overlap, or Conflict With the Proposed Rules</HD>
+                <P>62. None.</P>
+                <LSTSUB>
+                    <HD SOURCE="HED">List of Subjects</HD>
+                    <CFR>47 CFR Part 1</CFR>
+                    <P>Administrative practice and procedure, Communications, Communications equipment, Radio, Reporting and recordkeeping requirements, Telecommunications.</P>
+                    <CFR>47 CFR Part 15</CFR>
+                    <P>Communications equipment, Radio.</P>
+                    <CFR>47 CFR Part 90</CFR>
+                    <P>Administrative practice and procedure, Communications, Communications equipment, Radio, Reporting and recordkeeping requirements, Telecommunications.</P>
+                </LSTSUB>
+                <SIG>
+                    <P>Federal Communications Commission.</P>
+                    <NAME>Marlene Dortch,</NAME>
+                    <TITLE>Secretary, Office of the Secretary.</TITLE>
+                </SIG>
+                <HD SOURCE="HD1">Proposed Rules</HD>
+                <P>For the reasons discussed in the preamble, the Federal Communications Commission proposes to amend 47 CFR parts 2, 15, and 90 as follows:</P>
+                <PART>
+                    <HD SOURCE="HED">PART 2—FREQUENCY ALLOCATIONS AND RADIO TREATY MATTERS; GENERAL RULES AND REGULATIONS</HD>
+                </PART>
+                <AMDPAR>1. The authority citation for part 2 continues to read as follows:</AMDPAR>
+                <AUTH>
+                    <HD SOURCE="HED">Authority:</HD>
+                    <P> 47 U.S.C. 154, 302a, 303, and 336, unless otherwise noted.</P>
+                </AUTH>
+                8DE3.
+                <AMDPAR>2. Section 2.106 is amended by:</AMDPAR>
+                <AMDPAR>a. Revising pages 30-33, 35-42, 44, 54, 55, 58, and 59 of the Table of Frequency Allocations; and</AMDPAR>
+                <AMDPAR>b. Revising paragraph (c)(566).</AMDPAR>
+                <P>The revisions read as follows:</P>
+                <SECTION>
+                    <SECTNO>§ 2.106 </SECTNO>
+                    <SUBJECT>Table of Frequency Allocations.</SUBJECT>
+                    <STARS/>
+                      
+                    <BILCOD>BILLING CODE 6712-01-P</BILCOD>
+                    <GPH SPAN="3" DEEP="640">
+                        <PRTPAGE P="86132"/>
+                        <GID>EP28DE26.019</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="624">
+                        <PRTPAGE P="86133"/>
+                        <GID>EP28DE26.020</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="628">
+                        <PRTPAGE P="86134"/>
+                        <GID>EP28DE26.021</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="640">
+                        <PRTPAGE P="86135"/>
+                        <GID>EP28DE26.022</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="613">
+                        <PRTPAGE P="86136"/>
+                        <GID>EP28DE26.023</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="622">
+                        <PRTPAGE P="86137"/>
+                        <GID>EP28DE26.024</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="620">
+                        <PRTPAGE P="86138"/>
+                        <GID>EP28DE26.025</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="639">
+                        <PRTPAGE P="86139"/>
+                        <GID>EP28DE26.026</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="636">
+                        <PRTPAGE P="86140"/>
+                        <GID>EP28DE26.027</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="626">
+                        <PRTPAGE P="86141"/>
+                        <GID>EP28DE26.028</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="636">
+                        <PRTPAGE P="86142"/>
+                        <GID>EP28DE26.029</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="615">
+                        <PRTPAGE P="86143"/>
+                        <GID>EP28DE26.030</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="620">
+                        <PRTPAGE P="86144"/>
+                        <GID>EP28DE26.031</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="618">
+                        <PRTPAGE P="86145"/>
+                        <GID>EP28DE26.032</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="620">
+                        <PRTPAGE P="86146"/>
+                        <GID>EP28DE26.033</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="602">
+                        <PRTPAGE P="86147"/>
+                        <GID>EP28DE26.034</GID>
+                    </GPH>
+                    <GPH SPAN="3" DEEP="639">
+                        <PRTPAGE P="86148"/>
+                        <GID>EP28DE26.035</GID>
+                    </GPH>
+                      
+                    <BILCOD>BILLING CODE 6712-01-C</BILCOD>
+                    <STARS/>
+                    <P>(c) * * *</P>
+                    <P>
+                        (566) US566 A jamming solution may be authorized subject to part 90, subpart 
+                        <PRTPAGE P="86149"/>
+                        Z of this chapter to prevent the operation of wireless devices in correctional facilities deemed contraband through a federal, state, or local law, or a correctional facility rule, regulation, or policy. Jamming solution operation is permitted under a primary allocation in the fixed and land mobile services, limited to an authorized jamming containment area within a correctional facility. Operation beyond the authorized jamming containment area is strictly prohibited, is on a non-interference basis, and shall not cause harmful interference to authorized services or devices.
+                    </P>
+                    <STARS/>
+                </SECTION>
+                <PART>
+                    <HD SOURCE="HED">PART 15—RADIO FREQUENCY DEVICES</HD>
+                </PART>
+                <AMDPAR>3. The authority citation for part 15 continues to read as follows:</AMDPAR>
+                <AUTH>
+                    <HD SOURCE="HED">Authority:</HD>
+                    <P> 47 U.S.C. 154, 302a, 303, 304, 307, 336, 544a, and 549.</P>
+                </AUTH>
+                <AMDPAR>4. Section 15.1 is amended by revising paragraph (b) to read as follows:</AMDPAR>
+                <SECTION>
+                    <SECTNO>§ 15.1 </SECTNO>
+                    <SUBJECT>Scope of this part.</SUBJECT>
+                    <STARS/>
+                    <P>(b) The operation of an intentional or unintentional radiator that is not in accordance with the regulations in this part, and the operation of any jamming solution, as defined in § 90.1401 of this chapter, must be licensed pursuant to the provisions of section 301 of the Communications Act of 1934, as amended, unless otherwise exempted from the licensing requirements elsewhere in the chapter. The operation of an intentional radiator that is a contraband wireless device, as defined in § 1.9003 of this chapter, is not permitted, if located within a correctional facility, as defined in § 1.9003 of this chapter, where a jamming solution, as defined in § 90.1401 of this chapter, is authorized.</P>
+                    <STARS/>
+                </SECTION>
+                <PART>
+                    <HD SOURCE="HED">PART 90—PRIVATE LAND MOBILE RADIO SERVICES</HD>
+                </PART>
+                <AMDPAR>5. The authority citation for part 90 continues to read as follows:</AMDPAR>
+                <AUTH>
+                    <HD SOURCE="HED">Authority: </HD>
+                    <P> 47 U.S.C. 154(i), 161, 303(g), 303(r), 332(c)(7), 1401-1473.</P>
+                </AUTH>
+                <AMDPAR>6. Section 90.1405 is revised to read as follows:</AMDPAR>
+                <SECTION>
+                    <SECTNO>§ 90.1405 </SECTNO>
+                    <SUBJECT>Bands available.</SUBJECT>
+                    <P>The bands available for overlay licensing for jamming solutions in correctional facilities are 617-652 MHz, 716-728 MHz, 728-746 MHz, 746-757 MHz, 757-758 MHz, 758-769 MHz, 788-799 MHz, 862-869 MHz, 869-894 MHz, 935-940 MHz, 1390-1392 MHz, 1392-1395 MHz, 1432-1435 MHz, 1670-1675 MHz, 1695-1710 MHz, 1930-1990 MHz, 1995-2000 MHz, 2110-2180 MHz, 2180-2200 MHz, 2305-2315 MHz, 2315-2320 MHz, 2345-2350 MHz, 2350-2360 MHz, 2400-2483.5 MHz, 2496-2690 MHz, 3450-3550 MHz, 3550-3700 MHz, 3700-4140 MHz, 5150-5250 MHz, 5250-5350 MHz, 5470-5725 MHz, 5725-5850 MHz, 5850-5895 MHz, 5925-6425 MHz, 6425-6525 MHz, 6525-6875 MHz, 6875-7125 MHz, and the frequency bands listed in § 30.4 of this chapter in the Upper Microwave Flexible Use Service.</P>
+                </SECTION>
+                <AMDPAR>7. Section 90.1419 is amended by redesignating paragraphs (b) and (c) to paragraphs (c) and (d) and adding a new paragraph (b) to read as follows:</AMDPAR>
+                <SECTION>
+                    <SECTNO>§ 90.1419 </SECTNO>
+                    <SUBJECT>Power limits.</SUBJECT>
+                    <STARS/>
+                    <P>(b) Jamming solutions authorized pursuant to part 90, subpart Z and operating in bands that are also specified in part 15 of this chapter as permitting unlicensed device use shall not exceed the following power spectral density (PSD) limits:</P>
+                    <P>(1) In 2400-2483.5 MHz, 5150-5250 MHz, 5725-5895 MHz, and 6 GHz unlicensed bands, a radiated power of 200 mW/MHz (23 dBm/MHz) Equivalent Isotropic Radiated Power (EIRP).</P>
+                    <P>(c) Jamming solution providers shall use the minimum power necessary to effectively prevent communications solely within the licensed jamming containment area.</P>
+                    <P>
+                        (d) 
+                        <E T="03">Power measurement.</E>
+                         Measurement of the EIRP of jamming solution transmitters may be performed using peak or average measurement techniques. Average power measurements shall not exceed a peak-to-average ratio (PAR) of 13 dB.
+                    </P>
+                    <P>(1) For guidance on proper average measurement techniques, parties should consult a Commission-approved measurement technique (see FCC Laboratory's Knowledge Database); and</P>
+                    <P>(2) For purposes of this section, peak transmit power must be measured over an interval of continuous transmission using instrumentation calibrated in terms of an rms-equivalent voltage. The measurement results shall be properly adjusted for any instrument limitations, such as detector response times, limited resolution bandwidth capability when compared to the emission bandwidth, sensitivity, etc., so as to obtain a true peak measurement for the emission in question over the full bandwidth of the channel.</P>
+                </SECTION>
+                <AMDPAR>8. Section 90.1421 is amended by adding paragraph (c) to read as follows:</AMDPAR>
+                <SECTION>
+                    <SECTNO>§ 90.1421 </SECTNO>
+                    <SUBJECT>Emission limits.</SUBJECT>
+                    <STARS/>
+                    <P>(c) Jamming solutions authorized pursuant to part 90, subpart Z and operating in bands that are also specified in part 15 of this chapter as permitting unlicensed device use, shall attenuate the power of any emission outside a jamming solution frequency band(s) of operation in accordance with the following:</P>
+                    <P>(1) In the 2.4 GHz, 5.15-5.35 GHz, 5.47-5.895 GHz, and 6 GHz unlicensed bands, emissions outside the authorized band of operation must be suppressed at least to a level of −27 dBm/MHz.</P>
+                </SECTION>
+            </SUPLINF>
+            <FRDOC>[FR Doc. 2026-26380 Filed 12-23-26; 8:45 am]</FRDOC>
+            <BILCOD> BILLING CODE 6712-01-P</BILCOD>
+        </PRORULE>

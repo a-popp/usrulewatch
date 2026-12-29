@@ -1,0 +1,179 @@
+"""usrulewatch command line interface."""
+
+from __future__ import annotations
+
+import argparse
+import sys
+
+from . import db as dbmod
+from .fr_api import Client
+from .pipeline import backfill, reprocess, update
+
+DEFAULT_DB = "var/usrulewatch.sqlite"
+
+
+def _open(args):
+    return dbmod.connect(args.db)
+
+
+def cmd_backfill(args) -> int:
+    conn = _open(args)
+    with Client() as client:
+        stats = backfill(conn, client, days=args.days, overrides_path=args.overrides)
+    print(f"backfill complete: {stats}")
+    return 0 if stats["errors"] == 0 else 1
+
+
+def cmd_reprocess(args) -> int:
+    conn = _open(args)
+    stats = reprocess(conn)
+    print(f"reprocess complete: {stats}")
+    return 0 if stats["errors"] == 0 else 1
+
+
+def cmd_update(args) -> int:
+    conn = _open(args)
+    with Client() as client:
+        stats = update(conn, client, overrides_path=args.overrides)
+    print(f"update complete: {stats}")
+    return 0 if stats["errors"] == 0 else 1
+
+
+def cmd_review_list(args) -> int:
+    conn = _open(args)
+    rows = conn.execute(
+        "SELECT rf.id, rf.doc_key, rf.reason, rf.created_at, d.title"
+        " FROM review_flags rf LEFT JOIN documents d ON d.doc_key = rf.doc_key"
+        " WHERE rf.status = ? ORDER BY rf.created_at",
+        (args.status,),
+    ).fetchall()
+    for row in rows:
+        title = (row["title"] or "")[:60]
+        print(f"{row['id']:>5}  {row['reason']:<22}  {row['doc_key']:<28}  {title}")
+    print(f"{len(rows)} {args.status} review flags")
+    return 0
+
+
+def cmd_review_show(args) -> int:
+    conn = _open(args)
+    row = conn.execute(
+        "SELECT * FROM review_flags WHERE id=?", (args.id,)
+    ).fetchone()
+    if row is None:
+        print(f"no review flag with id {args.id}", file=sys.stderr)
+        return 1
+    print(f"flag {row['id']}: {row['reason']} on {row['doc_key']} ({row['status']})")
+    print(f"created: {row['created_at']}")
+    print(f"evidence: {row['evidence']}")
+    doc = dbmod.get_document(conn, row["doc_key"])
+    if doc is not None:
+        print()
+        print(f"title:     {doc['title']}")
+        print(f"type:      {doc['type']}  action: {doc['action']}")
+        print(f"published: {doc['publication_date']}")
+        print(f"dates:     {doc['dates_text']}")
+        print(f"api comments_close_on: {doc['api_comments_close_on']}")
+        print(f"api effective_on:      {doc['api_effective_on']}")
+        print(f"display deadline:      {doc['display_comment_deadline']} ({doc['deadline_status']})")
+        print(f"display effective:     {doc['display_effective_on']}")
+        mentions = conn.execute(
+            "SELECT date, kind, sentence FROM date_mentions WHERE doc_key=? ORDER BY date",
+            (row["doc_key"],),
+        ).fetchall()
+        if mentions:
+            print()
+            print("date mentions:")
+            for m in mentions:
+                print(f"  {m['date']}  {m['kind']:<10}  {m['sentence'][:100]}")
+    return 0
+
+
+def cmd_review_resolve(args) -> int:
+    conn = _open(args)
+    with conn:
+        cur = conn.execute(
+            "UPDATE review_flags SET status='resolved' WHERE id=? AND status='open'",
+            (args.id,),
+        )
+    if cur.rowcount == 0:
+        print(f"no open review flag with id {args.id}", file=sys.stderr)
+        return 1
+    print(f"flag {args.id} resolved")
+    return 0
+
+
+def cmd_report(args) -> int:
+    conn = _open(args)
+    counts = dbmod.counts(conn)
+    print("usrulewatch database report")
+    print(f"  documents:     {counts['documents']}")
+    print(f"  relationships: {counts['relationships']}")
+    print(f"  revisions:     {counts['revisions']}")
+    print(f"  review flags:  {counts['review_flags']}")
+    print(f"  date mentions: {counts['date_mentions']}")
+    print()
+    rows = conn.execute(
+        "SELECT deadline_status, COUNT(*) AS n FROM documents WHERE is_listed=1"
+        " GROUP BY deadline_status ORDER BY n DESC"
+    ).fetchall()
+    print("listed documents by deadline status:")
+    for row in rows:
+        print(f"  {row['deadline_status'] or 'null':<12}  {row['n']}")
+    print()
+    rows = conn.execute(
+        "SELECT reason, COUNT(*) AS n FROM review_flags WHERE status='open'"
+        " GROUP BY reason ORDER BY n DESC"
+    ).fetchall()
+    print("open review flags by reason:")
+    for row in rows:
+        print(f"  {row['reason']:<24}  {row['n']}")
+    runs = conn.execute(
+        "SELECT command, started_at, status FROM runs ORDER BY id DESC LIMIT 5"
+    ).fetchall()
+    print()
+    print("recent runs:")
+    for run in runs:
+        print(f"  {run['started_at']}  {run['command']:<24}  {run['status']}")
+    return 0
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(prog="usrulewatch")
+    parser.add_argument("--db", default=DEFAULT_DB, help="sqlite database path")
+    parser.add_argument("--overrides", default="overrides.toml", help="overrides file path")
+    sub = parser.add_subparsers(dest="command", required=True)
+
+    p = sub.add_parser("backfill", help="ingest the last N days of documents")
+    p.add_argument("--days", type=int, default=90)
+    p.set_defaults(func=cmd_backfill)
+
+    p = sub.add_parser("update", help="ingest recent documents and recheck open items")
+    p.set_defaults(func=cmd_update)
+
+    p = sub.add_parser("reprocess", help="recompute derived data from stored raw json")
+    p.set_defaults(func=cmd_reprocess)
+
+    p = sub.add_parser("review", help="review queue operations")
+    rsub = p.add_subparsers(dest="review_command", required=True)
+    pl = rsub.add_parser("list", help="list review flags")
+    pl.add_argument("--status", default="open", choices=["open", "resolved"])
+    pl.set_defaults(func=cmd_review_list)
+    ps = rsub.add_parser("show", help="show one review flag with document context")
+    ps.add_argument("id", type=int)
+    ps.set_defaults(func=cmd_review_show)
+    pr = rsub.add_parser("resolve", help="mark a review flag resolved")
+    pr.add_argument("id", type=int)
+    pr.set_defaults(func=cmd_review_resolve)
+
+    p = sub.add_parser("report", help="database summary")
+    p.set_defaults(func=cmd_report)
+    return parser
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = build_parser().parse_args(argv)
+    return args.func(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

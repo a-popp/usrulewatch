@@ -1,0 +1,139 @@
+{
+  "document_number": "2026-26231",
+  "type": "Rule",
+  "title": "Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes",
+  "abstract": "The FAA is adopting a new airworthiness directive (AD) for all ATR--GIE Avions de Transport R[eacute]gional Model ATR42 and ATR72 airplanes. This AD was prompted by reports of uncommanded nose landing gear (NLG) retraction. This AD requires a leakage test of certain landing gear selector valves (LGSVs) and replacement, as applicable, and limits the installation of affected parts under certain conditions. The FAA is issuing this AD to address the unsafe condition on these products.",
+  "action": "Final rule.",
+  "dates": "This AD is effective January 27, 2027.",
+  "publication_date": "2026-12-23",
+  "comments_close_on": null,
+  "effective_on": "2027-01-27",
+  "correction_of": null,
+  "corrections": [],
+  "related_documents": {
+    "Docket No. FAA-2026-8813": [
+      {
+        "document_number": "2026-19089",
+        "relationship_type": "airworthiness_rule_progression",
+        "html_url": "/d/2026-19089",
+        "action": "Notice of proposed rulemaking (NPRM).",
+        "publication_date": "2026-09-17",
+        "title": "Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes",
+        "docket_number": "Docket No. FAA-2026-8813"
+      }
+    ],
+    "Project Identifier MCAI-2026-00229-T": [
+      {
+        "document_number": "2026-19089",
+        "relationship_type": "airworthiness_rule_progression",
+        "html_url": "/d/2026-19089",
+        "action": "Notice of proposed rulemaking (NPRM).",
+        "publication_date": "2026-09-17",
+        "title": "Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes",
+        "docket_number": "Project Identifier MCAI-2026-00229-T"
+      }
+    ]
+  },
+  "agencies": [
+    {
+      "raw_name": "DEPARTMENT OF TRANSPORTATION",
+      "name": "Transportation Department",
+      "id": 492,
+      "url": "https://www.federalregister.gov/agencies/transportation-department",
+      "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+      "parent_id": null,
+      "slug": "transportation-department"
+    },
+    {
+      "raw_name": "Federal Aviation Administration",
+      "name": "Federal Aviation Administration",
+      "id": 159,
+      "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+      "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+      "parent_id": 492,
+      "slug": "federal-aviation-administration"
+    }
+  ],
+  "dockets": [
+    {
+      "supporting_documents": [
+        {
+          "title": "U.S. DOT/FAA - Supplemental AD Documents",
+          "document_id": "FAA-2026-8813-0006"
+        },
+        {
+          "title": "U.S. DOT/FAA - Supplemental AD Documents",
+          "document_id": "FAA-2026-8813-0002"
+        }
+      ],
+      "agency_name": "FAA",
+      "documents": [
+        {
+          "comment_count": 0,
+          "comment_start_date": "2026-12-23",
+          "updated_at": "2026-12-23T13:01:48.622-05:00",
+          "comment_url": "https://www.regulations.gov/commenton/FAA-2026-8813-0005",
+          "allow_late_comments": false,
+          "id": "FAA-2026-8813-0005",
+          "comment_end_date": null,
+          "regulations_dot_gov_open_for_comment": false
+        }
+      ],
+      "supporting_documents_count": 2,
+      "id": "FAA-2026-8813",
+      "title": "MCAI-2026-00229-T; ATR – GIE Avions de Transport Régional Model ATR42 and ATR72 airplanes; nose landing gear"
+    }
+  ],
+  "cfr_references": [
+    {
+      "chapter": null,
+      "citation_url": null,
+      "part": "39",
+      "title": 14
+    }
+  ],
+  "comment_url": null,
+  "regulations_dot_gov_info": {
+    "supporting_documents": [
+      {
+        "title": "U.S. DOT/FAA - Supplemental AD Documents",
+        "document_id": "FAA-2026-8813-0006"
+      },
+      {
+        "title": "U.S. DOT/FAA - Supplemental AD Documents",
+        "document_id": "FAA-2026-8813-0002"
+      }
+    ],
+    "regulatory_plan": {
+      "html_url": "https://www.federalregister.gov/regulations/2120-AA64/airworthiness-directives",
+      "title": "Airworthiness Directives"
+    },
+    "comments_count": 0,
+    "agency_id": "FAA",
+    "comments_url": "https://www.regulations.gov/docketBrowser?rpp=50&so=DESC&sb=postedDate&po=0&dct=PS&D=FAA-2026-8813",
+    "supporting_documents_count": 2,
+    "docket_id": "FAA-2026-8813",
+    "document_id": "FAA-2026-8813-0005",
+    "regulation_id_number": "2120-AA64",
+    "title": "MCAI-2026-00229-T; ATR – GIE Avions de Transport Régional Model ATR42 and ATR72 airplanes; nose landing gear",
+    "checked_regulationsdotgov_at": "2026-12-24T21:55:07Z"
+  },
+  "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26231/airworthiness-directives-atr-gie-avions-de-transport-rgional-airplanes",
+  "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26231.pdf",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/23/2026-26231.txt",
+  "full_text_xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/12/23/2026-26231.xml",
+  "citation": "91 FR 85185",
+  "docket_ids": [
+    "Docket No. FAA-2026-8813",
+    "Project Identifier MCAI-2026-00229-T",
+    "Amendment 39-23544",
+    "AD 2026-25-09"
+  ],
+  "regulation_id_numbers": [
+    "2120-AA64"
+  ],
+  "significant": false,
+  "start_page": 85185,
+  "end_page": 85187,
+  "subtype": null
+}

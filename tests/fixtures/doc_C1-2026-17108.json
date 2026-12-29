@@ -1,0 +1,113 @@
+{
+  "document_number": "C1-2026-17108",
+  "type": "Proposed Rule",
+  "title": "Withdrawal of International Airport Designation of Chalk Seaplane Base",
+  "abstract": null,
+  "action": null,
+  "dates": null,
+  "publication_date": "2026-09-29",
+  "comments_close_on": null,
+  "effective_on": null,
+  "correction_of": "https://www.federalregister.gov/api/v1/documents/2026-17108",
+  "corrections": [],
+  "related_documents": {
+    "Docket No. USCBP-2026-0892": [
+      {
+        "document_number": "2026-17108",
+        "relationship_type": null,
+        "html_url": "/d/2026-17108",
+        "action": "Notice of proposed rulemaking.",
+        "publication_date": "2026-08-21",
+        "title": "Withdrawal of International Airport Designation of Chalk Seaplane Base",
+        "docket_number": "Docket No. USCBP-2026-0892"
+      }
+    ]
+  },
+  "agencies": [
+    {
+      "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
+      "name": "Homeland Security Department",
+      "id": 227,
+      "url": "https://www.federalregister.gov/agencies/homeland-security-department",
+      "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
+      "parent_id": null,
+      "slug": "homeland-security-department"
+    },
+    {
+      "raw_name": "U.S. Customs and Border Protection",
+      "name": "U.S. Customs and Border Protection",
+      "id": 501,
+      "url": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
+      "json_url": "https://www.federalregister.gov/api/v1/agencies/501",
+      "parent_id": 227,
+      "slug": "u-s-customs-and-border-protection"
+    }
+  ],
+  "dockets": [
+    {
+      "supporting_documents": [],
+      "agency_name": "USCBP",
+      "documents": [
+        {
+          "comment_count": 0,
+          "comment_start_date": "2026-09-29",
+          "updated_at": "2026-09-29T12:56:49.004-04:00",
+          "comment_url": "https://www.regulations.gov/commenton/USCBP-2026-0892-0003",
+          "allow_late_comments": false,
+          "id": "USCBP-2026-0892-0003",
+          "comment_end_date": null,
+          "regulations_dot_gov_open_for_comment": false
+        }
+      ],
+      "supporting_documents_count": 0,
+      "id": "USCBP-2026-0892",
+      "title": "Withdrawal of International Airport Designation of Chalk Seaplane Base"
+    }
+  ],
+  "cfr_references": [
+    {
+      "chapter": null,
+      "citation_url": null,
+      "part": "100",
+      "title": 8
+    },
+    {
+      "chapter": null,
+      "citation_url": null,
+      "part": "122",
+      "title": 19
+    }
+  ],
+  "comment_url": null,
+  "regulations_dot_gov_info": {
+    "supporting_documents": [],
+    "regulatory_plan": {
+      "html_url": "https://www.federalregister.gov/regulations/1651-AB61/enhanced-air-cargo-advance-screening-acas-",
+      "title": "Enhanced Air Cargo Advance Screening (ACAS)"
+    },
+    "comments_count": 0,
+    "agency_id": "USCBP",
+    "comments_url": "https://www.regulations.gov/docketBrowser?rpp=50&so=DESC&sb=postedDate&po=0&dct=PS&D=USCBP-2026-0892",
+    "supporting_documents_count": 0,
+    "docket_id": "USCBP-2026-0892",
+    "document_id": "USCBP-2026-0892-0003",
+    "regulation_id_number": "1651-AB61",
+    "title": "Withdrawal of International Airport Designation of Chalk Seaplane Base",
+    "checked_regulationsdotgov_at": "2026-12-23T14:55:12Z"
+  },
+  "html_url": "https://www.federalregister.gov/documents/2026/09/29/C1-2026-17108/withdrawal-of-international-airport-designation-of-chalk-seaplane-base",
+  "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-29/pdf/C1-2026-17108.pdf",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/09/29/C1-2026-17108.txt",
+  "full_text_xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/09/29/C1-2026-17108.xml",
+  "citation": "91 FR 61346",
+  "docket_ids": [
+    "Docket No. USCBP-2026-0892"
+  ],
+  "regulation_id_numbers": [
+    "1651-AB51"
+  ],
+  "significant": false,
+  "start_page": 61346,
+  "end_page": 61346,
+  "subtype": null
+}

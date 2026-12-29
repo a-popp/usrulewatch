@@ -1,0 +1,152 @@
+{
+  "document_number": "2026-26380",
+  "type": "Proposed Rule",
+  "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+  "abstract": "In this document, the Federal Communications Commission (FCC or Commission) adopted a Fourth Notice of Proposed Rulemaking that seeks comment on a proposed framework to deauthorize unlicensed part 15 operations in the correctional facility context and on mechanisms to authorize the deployment of jamming solutions on unlicensed spectrum. To further develop the record, the Commission also seeks comment on application of jamming solutions to satellite communications. Finally, the Commission seeks comment on potential adjustments to wireless provider networks to provide additional safeguards for the implementation of jamming solutions, possible additional solutions provider compliance or monitoring obligations to protect authorized users, including public safety users, as well as an approach whereby the Commission would establish \"quiet zones\" in and around certain correctional facilities.",
+  "action": "Proposed rule.",
+  "dates": "Interested parties may file comments on or before February 26, 2027; and reply comments on or before March 29, 2027. Written comments on the Initial Regulatory Flexibility Analysis (IRFA) in this document must have a separate and distinct heading designating them as responses to the IRFA and must be submitted on or before January 27, 2027.",
+  "publication_date": "2026-12-28",
+  "comments_close_on": "2027-03-29",
+  "effective_on": "2027-02-26",
+  "correction_of": null,
+  "corrections": [],
+  "related_documents": {
+    "GN Docket No. 13-111": [
+      {
+        "document_number": "2013-14405",
+        "relationship_type": null,
+        "html_url": "/d/2013-14405",
+        "action": "Proposed rule.",
+        "publication_date": "2013-06-18",
+        "title": "Promoting Technological Solutions to Combat Contraband Wireless Device Use in Correctional Facilities",
+        "docket_number": "GN Docket No. 13-111"
+      },
+      {
+        "document_number": "2017-09885",
+        "relationship_type": null,
+        "html_url": "/d/2017-09885",
+        "action": "Final rule.",
+        "publication_date": "2017-05-18",
+        "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+        "docket_number": "GN Docket No. 13-111"
+      },
+      {
+        "document_number": "2017-09886",
+        "relationship_type": null,
+        "html_url": "/d/2017-09886",
+        "action": "Proposed rule.",
+        "publication_date": "2017-05-18",
+        "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+        "docket_number": "GN Docket No. 13-111"
+      },
+      {
+        "document_number": "2017-22635",
+        "relationship_type": null,
+        "html_url": "/d/2017-22635",
+        "action": "Final rule; announcement of effective date.",
+        "publication_date": "2017-10-20",
+        "title": "Promoting Technological Solutions to Combat Contraband Wireless Devices in Correctional Facilities",
+        "docket_number": "GN Docket No. 13-111"
+      },
+      {
+        "document_number": "2021-15748",
+        "relationship_type": null,
+        "html_url": "/d/2021-15748",
+        "action": "Final rule.",
+        "publication_date": "2021-08-13",
+        "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+        "docket_number": "GN Docket No. 13-111"
+      },
+      {
+        "document_number": "2021-16463",
+        "relationship_type": null,
+        "html_url": "/d/2021-16463",
+        "action": "Proposed rule.",
+        "publication_date": "2021-08-13",
+        "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+        "docket_number": "GN Docket No. 13-111"
+      },
+      {
+        "document_number": "2021-27727",
+        "relationship_type": null,
+        "html_url": "/d/2021-27727",
+        "action": "Petition for Reconsideration.",
+        "publication_date": "2021-12-22",
+        "title": "Petition for Reconsideration of Action in Rulemaking Proceeding",
+        "docket_number": "GN Docket No. 13-111"
+      },
+      {
+        "document_number": "2022-09203",
+        "relationship_type": null,
+        "html_url": "/d/2022-09203",
+        "action": "Final rule; announcement of effective date.",
+        "publication_date": "2022-05-03",
+        "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+        "docket_number": "GN Docket No. 13-111"
+      },
+      {
+        "document_number": "2025-21325",
+        "relationship_type": "refers_to_antecedent_by_citation",
+        "html_url": "/d/2025-21325",
+        "action": "Proposed rule.",
+        "publication_date": "2025-11-26",
+        "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+        "docket_number": "GN Docket No. 13-111"
+      }
+    ]
+  },
+  "agencies": [
+    {
+      "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+      "name": "Federal Communications Commission",
+      "id": 161,
+      "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+      "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+      "parent_id": null,
+      "slug": "federal-communications-commission"
+    }
+  ],
+  "dockets": [],
+  "cfr_references": [
+    {
+      "chapter": null,
+      "citation_url": null,
+      "part": "2",
+      "title": 47
+    },
+    {
+      "chapter": null,
+      "citation_url": null,
+      "part": "15",
+      "title": 47
+    },
+    {
+      "chapter": null,
+      "citation_url": null,
+      "part": "90",
+      "title": 47
+    }
+  ],
+  "comment_url": null,
+  "regulations_dot_gov_info": {
+    "comments_count": 0,
+    "agency_id": "FCC",
+    "document_id": "FCC-2026-5054-0001",
+    "checked_regulationsdotgov_at": "2026-12-28T18:55:12Z"
+  },
+  "html_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional",
+  "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26380.pdf",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/28/2026-26380.txt",
+  "full_text_xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/12/28/2026-26380.xml",
+  "citation": "91 FR 86120",
+  "docket_ids": [
+    "GN Docket No. 13-111",
+    "FCC 26-80",
+    "FR ID 384315"
+  ],
+  "regulation_id_numbers": [],
+  "significant": null,
+  "start_page": 86120,
+  "end_page": 86149,
+  "subtype": null
+}
