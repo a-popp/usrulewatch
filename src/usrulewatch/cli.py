@@ -3,11 +3,13 @@
 from __future__ import annotations
 
 import argparse
+import getpass
 import sys
 
 from . import db as dbmod
 from .fr_api import Client
 from .pipeline import backfill, reprocess, update
+from .secrets_store import KNOWN_SECRETS, delete_secret, secret_source, store_secret
 
 DEFAULT_DB = "var/usrulewatch.sqlite"
 
@@ -137,6 +139,48 @@ def cmd_report(args) -> int:
     return 0
 
 
+def cmd_secrets_set(args) -> int:
+    if args.name not in KNOWN_SECRETS:
+        print(f"unknown secret {args.name!r}; known: {', '.join(KNOWN_SECRETS)}", file=sys.stderr)
+        return 1
+    entered = getpass.getpass(f"enter value for {args.name} (not echoed): ")
+    if not entered.strip():
+        print("empty value; nothing stored", file=sys.stderr)
+        return 1
+    store_secret(args.name, entered.strip())
+    print(f"{args.name} stored in the OS keyring (never written to disk)")
+    return 0
+
+
+def cmd_secrets_status(args) -> int:
+    for name in KNOWN_SECRETS:
+        print(f"{name:<24}  {secret_source(name) or 'not found'}")
+    return 0
+
+
+def cmd_secrets_delete(args) -> int:
+    if delete_secret(args.name):
+        print(f"{args.name} removed from the OS keyring")
+    else:
+        print(f"{args.name} was not in the OS keyring")
+    return 0
+
+
+def cmd_bakeoff(args) -> int:
+    from .bakeoff import run_bakeoff
+
+    conn = _open(args)
+    stats = run_bakeoff(
+        conn,
+        n_docs=args.docs,
+        dry_run=args.dry_run,
+        cap=args.cap,
+        yes=args.yes,
+    )
+    print(f"bakeoff: {stats}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="usrulewatch")
     parser.add_argument("--db", default=DEFAULT_DB, help="sqlite database path")
@@ -167,6 +211,24 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser("report", help="database summary")
     p.set_defaults(func=cmd_report)
+
+    p = sub.add_parser("secrets", help="manage secrets in the OS keyring")
+    ssub = p.add_subparsers(dest="secrets_command", required=True)
+    ps = ssub.add_parser("set", help="store a secret in the OS keyring")
+    ps.add_argument("name")
+    ps.set_defaults(func=cmd_secrets_set)
+    ps = ssub.add_parser("status", help="show where each secret resolves from")
+    ps.set_defaults(func=cmd_secrets_status)
+    ps = ssub.add_parser("delete", help="remove a secret from the OS keyring")
+    ps.add_argument("name")
+    ps.set_defaults(func=cmd_secrets_delete)
+
+    p = sub.add_parser("bakeoff", help="run the model bake-off over varied documents")
+    p.add_argument("--docs", type=int, default=15)
+    p.add_argument("--cap", type=float, default=20.0, help="monthly budget cap in USD")
+    p.add_argument("--dry-run", action="store_true", help="cost estimate only, no calls")
+    p.add_argument("--yes", action="store_true", help="spend without interactive confirmation")
+    p.set_defaults(func=cmd_bakeoff)
     return parser
 
 

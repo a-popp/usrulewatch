@@ -10,7 +10,7 @@ import json
 import sqlite3
 from pathlib import Path
 
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS meta (
@@ -145,6 +145,40 @@ CREATE TABLE IF NOT EXISTS runs (
     status TEXT NOT NULL DEFAULT 'running',
     notes TEXT
 );
+
+CREATE TABLE IF NOT EXISTS summaries (
+    doc_key TEXT NOT NULL,
+    model TEXT NOT NULL,
+    prompt_version TEXT NOT NULL,
+    source_hash TEXT NOT NULL,
+    created_at TEXT NOT NULL,
+    headline TEXT,
+    summary TEXT,
+    topics TEXT,
+    evidence TEXT,
+    input_tokens INTEGER,
+    output_tokens INTEGER,
+    cost_usd REAL,
+    truncated_input INTEGER NOT NULL DEFAULT 0,
+    validation TEXT NOT NULL,
+    validation_detail TEXT,
+    PRIMARY KEY (doc_key, model, prompt_version)
+);
+
+CREATE TABLE IF NOT EXISTS budget_entries (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    created_at TEXT NOT NULL,
+    month TEXT NOT NULL,
+    model TEXT NOT NULL,
+    doc_key TEXT,
+    purpose TEXT NOT NULL,
+    reserved_usd REAL NOT NULL,
+    actual_usd REAL,
+    input_tokens INTEGER,
+    output_tokens INTEGER,
+    status TEXT NOT NULL DEFAULT 'reserved'
+);
+CREATE INDEX IF NOT EXISTS idx_budget_month ON budget_entries(month);
 """
 
 TRACKED_FIELDS = [
@@ -166,6 +200,13 @@ def connect(path: str | Path) -> sqlite3.Connection:
     if row is None:
         conn.execute(
             "INSERT INTO meta(key, value) VALUES ('schema_version', ?)", (str(SCHEMA_VERSION),)
+        )
+        conn.commit()
+    elif int(row["value"]) == 2 and SCHEMA_VERSION == 3:
+        # v3 is purely additive (summaries, budget_entries); the executescript
+        # above already created the tables.
+        conn.execute(
+            "UPDATE meta SET value=? WHERE key='schema_version'", (str(SCHEMA_VERSION),)
         )
         conn.commit()
     elif int(row["value"]) != SCHEMA_VERSION:
