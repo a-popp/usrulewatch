@@ -1,9 +1,9 @@
 """Backfill/update orchestration tests with a stubbed client."""
 
+from conftest import load_doc, load_xml
+
 from usrulewatch import db as dbmod
 from usrulewatch.pipeline import backfill, update
-
-from conftest import load_doc, load_xml
 
 
 class StubClient:

@@ -3,10 +3,10 @@
 import copy
 import json
 
+from conftest import load_doc, load_xml
+
 from usrulewatch.ingest import ingest_document, store_document_text
 from usrulewatch.production import select_eval_documents
-
-from conftest import load_doc, load_xml
 
 NOW = "2026-12-26T12:00:00+00:00"
 

@@ -14,6 +14,7 @@ to the OS keyring.
 from __future__ import annotations
 
 import os
+from contextlib import suppress
 from pathlib import Path
 
 SERVICE = "usrulewatch"
@@ -52,14 +53,14 @@ def get_secret(name: str, env: dict | None = None) -> str:
     if value:
         return value
 
-    try:
+    # Keyring backends raise diverse errors; a backend failure must never
+    # break the .env fallback.
+    with suppress(Exception):
         import keyring
 
         value = keyring.get_password(SERVICE, name)
         if value:
             return value
-    except Exception:
-        pass  # keyring unavailable or empty: fall through to .env
 
     value = _read_dotenv(Path(".env"), env_name)
     if value:
@@ -85,7 +86,7 @@ def delete_secret(name: str) -> bool:
     try:
         keyring.delete_password(SERVICE, name)
         return True
-    except Exception:
+    except Exception:  # noqa: BLE001 - deleting is best-effort cleanup
         return False
 
 
@@ -95,13 +96,12 @@ def secret_source(name: str, env: dict | None = None) -> str | None:
     env = os.environ if env is None else env
     if env.get(env_name):
         return "environment"
-    try:
+    # Backend failure just means "not from keyring".
+    with suppress(Exception):
         import keyring
 
         if keyring.get_password(SERVICE, name):
             return "keyring"
-    except Exception:
-        pass
     if _read_dotenv(Path(".env"), env_name):
         return ".env"
     return None

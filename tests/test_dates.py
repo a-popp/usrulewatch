@@ -2,12 +2,14 @@
 
 from datetime import date
 
+from conftest import load_doc
 
 from usrulewatch.dates import (
-    DateMention, parse_date_mentions, select_comment_deadline, select_effective_date,
+    DateMention,
+    parse_date_mentions,
+    select_comment_deadline,
+    select_effective_date,
 )
-
-from conftest import load_doc
 
 
 def mentions_for(number):

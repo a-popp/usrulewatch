@@ -11,7 +11,7 @@ from __future__ import annotations
 import hashlib
 import re
 import sqlite3
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 from . import dates as datemod
 from . import db as dbmod
@@ -20,14 +20,14 @@ LISTED_TYPES = {"RULE", "PRORULE", "Rule", "Proposed Rule"}
 
 
 def utcnow() -> str:
-    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+    return datetime.now(UTC).isoformat(timespec="seconds")
 
 
 def source_hash(doc: dict) -> str:
     return hashlib.sha256(dbmod.dump_json(doc).encode("utf-8")).hexdigest()
 
 
-CORRECTION_RE = re.compile(r"\bcorrecting\b|\bcorrections?\b", re.I)
+CORRECTION_RE = re.compile(r"\bcorrecting\b|\bcorrections?\b", re.IGNORECASE)
 
 
 def is_correction(doc: dict) -> bool:

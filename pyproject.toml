@@ -33,3 +33,5 @@ testpaths = ["tests"]
 [tool.ruff]
 target-version = "py312"
 line-length = 100
+# .devin is agent tooling managed outside this project, not project code.
+extend-exclude = [".devin"]

@@ -1,10 +1,10 @@
 """Ingestion tests: idempotency, revisions, relationships, review flags."""
 
 
+from conftest import load_doc, load_xml
+
 from usrulewatch import db as dbmod
 from usrulewatch.ingest import ingest_document, store_document_text
-
-from conftest import load_doc, load_xml
 
 NOW = "2026-12-26T12:00:00+00:00"
 

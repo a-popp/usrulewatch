@@ -117,7 +117,7 @@ def run_bakeoff(
                     print(f"budget stop: {exc}", file=sys.stderr)
                     stats["budget_stopped"] = True
                     return stats
-                except Exception as exc:
+                except Exception as exc:  # noqa: BLE001 - record and continue
                     print(f"error {model} {doc['doc_key']}: {exc}", file=sys.stderr)
                     stats["errors"] += 1
                     continue

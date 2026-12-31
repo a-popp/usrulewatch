@@ -178,9 +178,7 @@ def parse_response(content: str) -> dict:
     return json.loads(text[start : end + 1])
 
 
-_MONTHS = (
-    "january february march april may june july august september october november december"
-).split()
+_MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
 _MONTH_ALT = {
     m[:3]: m for m in _MONTHS
 } | {m: m for m in _MONTHS} | {"sept": "september"}
@@ -327,19 +325,20 @@ def validate_summary(parsed: dict, source_text: str) -> list[str]:
                     "participation deadline from the document's dates is missing"
                     " from the summary"
                 )
-        elif re.search(r"\b(comments?|objections?|hearing)\b", dates_section.group(1), re.I):
+        elif re.search(r"\b(comments?|objections?|hearing)\b", dates_section.group(1), re.IGNORECASE):
             # The proximity classifier can miss participation deadlines
             # when agency names or times of day intervene ("must be received
             # by the U.S. Department of Labor by February 22, 2027" parses as
             # kind 'other'). Fallback: participation language plus any date
             # in the blob means the output must carry at least one date.
             blob = dates_section.group(1)
-            if _DATE_RE.search(blob) or _ISO_RE.search(blob):
-                if not (_DATE_RE.search(output_text) or _ISO_RE.search(output_text)):
-                    failures.append(
-                        "participation language in the document's dates but no"
-                        " date in the summary"
-                    )
+            if (_DATE_RE.search(blob) or _ISO_RE.search(blob)) and not (
+                _DATE_RE.search(output_text) or _ISO_RE.search(output_text)
+            ):
+                failures.append(
+                    "participation language in the document's dates but no"
+                    " date in the summary"
+                )
 
     # Banned stock phrasing (mirror of the visual-identity copy rules)
     banned = re.findall(

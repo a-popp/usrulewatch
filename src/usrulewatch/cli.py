@@ -240,7 +240,7 @@ def cmd_summarize(args) -> int:
     print(f"summarize: {len(docs)} documents on {args.model}, worst-case ${est:.4f}")
     if args.dry_run:
         for doc in docs:
-            print(f"  {doc['doc_key']:<28} {str(doc['deadline_status']):<12}"
+            print(f"  {doc['doc_key']:<28} {doc['deadline_status']!s:<12}"
                   f" {(doc['title'] or '')[:60]}")
         return 0
     if not args.yes:

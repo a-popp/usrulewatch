@@ -1,10 +1,10 @@
 """Override application and staleness tests."""
 
+from conftest import load_doc
+
 from usrulewatch import db as dbmod
 from usrulewatch.ingest import ingest_document
 from usrulewatch.overrides import apply_overrides
-
-from conftest import load_doc
 
 NOW = "2026-12-26T12:00:00+00:00"
 

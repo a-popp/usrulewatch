@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import time
 from collections.abc import Iterator
-from typing import Any
+from typing import Any, Self
 
 import httpx
 
@@ -51,7 +51,7 @@ class Client:
     def close(self) -> None:
         self._client.close()
 
-    def __enter__(self) -> "Client":
+    def __enter__(self) -> Self:
         return self
 
     def __exit__(self, *exc) -> None:
@@ -97,8 +97,7 @@ class Client:
         while url:
             payload = self.get_json(url, params=params)
             params = None  # next_page_url carries its own parameters
-            for result in payload.get("results", []):
-                yield result
+            yield from payload.get("results", [])
             url = payload.get("next_page_url")
 
     def get_document(self, document_number: str) -> dict:

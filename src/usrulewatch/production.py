@@ -8,7 +8,13 @@ import sys
 from . import budget
 from .inference import InferenceClient, worst_case_cost
 from .secrets_store import get_secret
-from .summarize import MAX_OUTPUT_TOKENS, PROMPT_VERSION, build_messages, estimate_tokens, summarize_document
+from .summarize import (
+    MAX_OUTPUT_TOKENS,
+    PROMPT_VERSION,
+    build_messages,
+    estimate_tokens,
+    summarize_document,
+)
 
 PRODUCTION_MODEL = "glm-5.3-flash"
 
@@ -117,7 +123,7 @@ def run_summarize(
                 print(f"budget stop: {exc}", file=sys.stderr)
                 stats["budget_stopped"] = True
                 break
-            except Exception as exc:
+            except Exception as exc:  # noqa: BLE001 - record and continue
                 print(f"error {doc['doc_key']}: {exc}", file=sys.stderr)
                 stats["errors"] += 1
                 continue

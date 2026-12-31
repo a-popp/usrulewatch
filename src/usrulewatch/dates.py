@@ -23,23 +23,23 @@ DATE_RE = re.compile(
 )
 FR_CITATION_RE = re.compile(r"\b\d+\s+FR\s+\d+\b")
 
-REPLY_RE = re.compile(r"\breply\s+(?:to\s+)?(?:written\s+)?comments?\b", re.I)
+REPLY_RE = re.compile(r"\breply\s+(?:to\s+)?(?:written\s+)?comments?\b", re.IGNORECASE)
 PAPERWORK_RE = re.compile(
     r"\b(IRFA|initial regulatory flexibility|regulatory flexibility analysis|"
     r"paperwork reduction|information collection)\b",
-    re.I,
+    re.IGNORECASE,
 )
-EFFECTIVE_RE = re.compile(r"\beffective\b", re.I)
-ENFORCEMENT_RE = re.compile(r"\benforc", re.I)
-MEETING_RE = re.compile(r"\b(hearing|meeting)s?\b", re.I)
-COMMENT_RE = re.compile(r"\b(comments?|objections?)\b", re.I)
+EFFECTIVE_RE = re.compile(r"\beffective\b", re.IGNORECASE)
+ENFORCEMENT_RE = re.compile(r"\benforc", re.IGNORECASE)
+MEETING_RE = re.compile(r"\b(hearing|meeting)s?\b", re.IGNORECASE)
+COMMENT_RE = re.compile(r"\b(comments?|objections?)\b", re.IGNORECASE)
 DEADLINE_RE = re.compile(
     r"(on or before|no later than|\bdue\b|must be received|received by|"
     r"must be filed|must be submitted|submitted on|closing|\bdeadline\b|\buntil\b|"
     r"postmarked|\bcloses\b|\bclose on\b|must receive|filed by|\bsubmit\b|\bfile\b)",
-    re.I,
+    re.IGNORECASE,
 )
-PUBLISHED_RE = re.compile(r"\bpublished\b", re.I)
+PUBLISHED_RE = re.compile(r"\bpublished\b", re.IGNORECASE)
 
 
 @dataclass(frozen=True)
