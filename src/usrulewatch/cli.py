@@ -181,6 +181,16 @@ def cmd_bakeoff(args) -> int:
     return 0
 
 
+def cmd_bakeoff_report(args) -> int:
+    from .bakeoff_report import write_reports
+
+    conn = _open(args)
+    comp_path, packet_path = write_reports(conn)
+    print(f"wrote {comp_path}")
+    print(f"wrote {packet_path}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="usrulewatch")
     parser.add_argument("--db", default=DEFAULT_DB, help="sqlite database path")
@@ -229,6 +239,9 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--dry-run", action="store_true", help="cost estimate only, no calls")
     p.add_argument("--yes", action="store_true", help="spend without interactive confirmation")
     p.set_defaults(func=cmd_bakeoff)
+
+    p = sub.add_parser("bakeoff-report", help="write bake-off comparison and review packet")
+    p.set_defaults(func=cmd_bakeoff_report)
     return parser
 
 

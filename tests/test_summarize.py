@@ -232,7 +232,12 @@ def test_secret_from_environment():
     assert get_secret("do-model-access-key", env=env) == "from-env"
 
 
-def test_secret_missing_raises():
+def test_secret_missing_raises(monkeypatch, tmp_path):
+    import keyring
+
+    # Isolate from the machine's real keyring and any local .env.
+    monkeypatch.setattr(keyring, "get_password", lambda service, name: None)
+    monkeypatch.chdir(tmp_path)
     with pytest.raises(SecretNotFound):
         get_secret("do-model-access-key", env={})
 
