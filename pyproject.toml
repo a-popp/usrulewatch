@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "MIT" }
 dependencies = [
-    "httpx>=0.28,<0.29",
+    "httpx>=0.28,<0.30",
     "keyring>=25.5,<26",
     "tzdata>=2025.2; platform_system=='Windows'",
 ]
