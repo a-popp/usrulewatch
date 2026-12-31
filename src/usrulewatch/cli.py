@@ -195,8 +195,13 @@ def cmd_secrets_set(args) -> int:
 
 
 def cmd_secrets_status(args) -> int:
+    configured_count = 0
     for name in KNOWN_SECRETS:
-        print(f"{name:<24}  {secret_source(name) or 'not found'}")
+        if secret_source(name) is not None:
+            configured_count += 1
+    total = len(KNOWN_SECRETS)
+    print(f"secrets configured: {configured_count}/{total}")
+    print(f"secrets not found: {total - configured_count}/{total}")
     return 0
 
 
