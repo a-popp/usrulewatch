@@ -4,7 +4,9 @@ Plain-language summaries of Federal Register rules and proposed rules, built
 for ordinary U.S. residents: what is changing, who it affects, and what you
 can do about it.
 
-**Status: Milestone 1 (ingestion).** No summarization, site, or deployment yet.
+**Status: Milestones 1 (ingestion) and 2 (summarization) complete.** The
+full corpus — over a thousand rules and proposed rules — carries validated
+plain-language summaries. No site or deployment yet (Milestone 3).
 
 ## Setup
 
@@ -16,7 +18,9 @@ uv run pytest
 uv run ruff check .
 ```
 
-Unit tests run offline from recorded fixtures in `tests/fixtures/`.
+Unit tests run offline from recorded fixtures in `tests/fixtures/`. CI
+(GitHub Actions) runs ruff and pytest across ubuntu/windows on Python
+3.12/3.13, plus a full-history gitleaks scan.
 
 ## Operation
 
@@ -26,7 +30,26 @@ uv run usrulewatch update               # new publications + recheck open items
 uv run usrulewatch review list          # items needing a human decision
 uv run usrulewatch review show <flag-id>
 uv run usrulewatch report               # counts, conflicts, missing data
+uv run usrulewatch refresh-text         # re-parse XML after parser improvements
 ```
+
+Summarization uses DigitalOcean serverless inference (production model
+`glm-5.3-flash`, chosen by a three-model bake-off). The model access key
+lives in the OS keyring — never in files:
+
+```powershell
+uv run usrulewatch secrets set do-model-access-key   # hidden prompt, stored encrypted
+uv run usrulewatch secrets status                    # where the key resolves from
+uv run usrulewatch summarize --docs 100              # paid; asks before spending
+uv run usrulewatch bakeoff-report                    # regenerate summary review packets
+```
+
+Every paid call goes through the budget ledger (reserve, then reconcile to
+actual cost) with a $20/month hard cap. Summaries are cached on source hash
++ prompt version + model, so re-running only bills new or changed documents.
+Validation is the trust layer: evidence quotes must be verbatim in the
+source the model saw, and every date and number in a summary must appear in
+that source — arithmetic by the model is a violation, not a feature.
 
 The database is `var/usrulewatch.sqlite` (gitignored); extracted XML
 preamble sections are cached inside it keyed by content hash. Human date and
@@ -68,16 +91,24 @@ Verified against live responses in December 2026. Field names come from
 9. **Pagination:** only the first 2,000 results are pageable and counts cap
    at 10,000, so all queries are split into date windows.
 10. **The XML full text labels the DATES section `<EFFDATE>`** even in
-    proposed rules. Preamble sections parsed: `SUM`, `EFFDATE`, `ADD`,
-    `SUPLINF`.
-11. **Abstracts sometimes contain encoding artifacts** (e.g. `R[eacute]gional`).
+    proposed rules, and sections can be *siblings* of `<PREAMB>` rather than
+    children — `SUPLINF` in particular lives outside it in the wild. The
+    parser searches the document tree, not just the preamble element.
+11. **Neither the API `dates_text` nor the XML dates section is reliably
+    complete on its own.** Each sometimes carries deadlines the other omits
+    (2026-26192, 2026-22739: comment deadlines absent from the API text).
+    Consumer-facing uses merge both, deduplicating by containment.
+12. **Abstracts sometimes contain encoding artifacts** (e.g. `R[eacute]gional`).
     Raw values are preserved verbatim; display copies are cleaned in M3.
 
 ## Costs and recovery
 
-M1 costs nothing: the Federal Register API is free and unauthenticated.
-Planned production costs (~$13–17/month) and recovery procedures are covered
-here once deployment exists (Milestone 5).
+Ingestion costs nothing: the Federal Register API is free and
+unauthenticated. Summarization is cheap at measured rates: about **$0.0017
+per document** on `glm-5.3-flash` (the entire initial corpus of ~1,000
+documents cost under $2), so the $20/month cap has large headroom even with
+daily updates and retries. Deployment costs and recovery procedures are
+covered here once the site exists (Milestone 3+).
 
 ## License
 

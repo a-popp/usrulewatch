@@ -1,0 +1,7 @@
+# Optional for contributors: pip install pre-commit && pre-commit install
+# CI runs the same scan regardless; this catches leaks before commit.
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks

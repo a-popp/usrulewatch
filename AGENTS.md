@@ -11,8 +11,9 @@
 <!-- END MANAGED WORKSPACE BLOCK -->
 
 Public-interest static site turning Federal Register rules and proposed rules
-into plain-language summaries. Milestone 1 (ingestion) is done; Milestone 2
-(summaries) uses DigitalOcean serverless inference with the production model
+into plain-language summaries. Milestones 1 (ingestion) and 2 (summaries)
+are done: the full corpus carries validated summaries. Milestone 2 uses
+DigitalOcean serverless inference with the production model
 `glm-5.3-flash`, chosen by bake-off. Paid calls require a model access key
 (stored in the OS keyring via `usrulewatch secrets set do-model-access-key`)
 and always go through the budget ledger; the monthly hard cap is $20.
@@ -27,7 +28,13 @@ uv run usrulewatch backfill --days 90
 uv run usrulewatch update
 uv run usrulewatch review list
 uv run usrulewatch report
+uv run usrulewatch secrets status
+uv run usrulewatch summarize --docs 100 --dry-run
+uv run usrulewatch refresh-text
 ```
+
+CI runs ruff, pytest (ubuntu/windows x python 3.12/3.13) and a full-history
+gitleaks scan on push and pull requests.
 
 The SQLite database and caches live in `var/` (gitignored). Tests run offline
 from recorded fixtures in `tests/fixtures/`; never call the live API in unit

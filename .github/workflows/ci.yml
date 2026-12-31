@@ -9,6 +9,19 @@ permissions:
   contents: read
 
 jobs:
+  gitleaks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # full history: leaks must be caught wherever they landed
+      - uses: gitleaks/gitleaks-action@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # No license key needed while the repo lives on a personal account.
+          # If it ever moves to an organization, add GITLEAKS_LICENSE here
+          # (free key from gitleaks.io).
+
   lint:
     runs-on: ubuntu-latest
     steps:

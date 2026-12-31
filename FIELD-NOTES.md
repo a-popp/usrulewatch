@@ -17,7 +17,9 @@ or summarization on top.
   with the day before.
 - Full-text XML at `full_text_xml_url`; preamble sections are tagged
   `SUM`, `EFFDATE` (the DATES section even in proposed rules), `ADD`,
-  `FURINF`, `SUPLINF`.
+  `FURINF`, `SUPLINF`. Section elements can be siblings of `PREAMB` rather
+  than children — `SUPLINF` is outside it in every document sampled
+  (M2 finding); parsers must search the document tree.
 
 ## Field semantics — the traps
 
