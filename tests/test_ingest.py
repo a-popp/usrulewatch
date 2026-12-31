@@ -233,3 +233,30 @@ def test_flags_autoresolve_when_condition_clears(conn):
         "SELECT COUNT(*) n FROM review_flags WHERE doc_key=? AND status='resolved'", (key,)
     ).fetchone()["n"]
     assert resolved >= 1
+
+
+def test_preamble_sections_outside_preamb():
+    """2026-26055 places SUPLINF as a sibling of PREAMB, not a child.
+    Parser v1 only looked inside PREAMB and silently dropped all
+    supplementary information."""
+    from usrulewatch.fulltext import parse_preamble
+
+    sections = parse_preamble(load_xml("2026-26055"))
+    assert sections.supplementary
+    assert len(sections.supplementary) > 10000
+    assert sections.dates
+    assert "January 21, 2027" in sections.dates
+
+
+def test_parser_version_triggers_reparse(conn):
+    """A stale parser_version must re-parse even when the XML hash matches."""
+    key = ingest(conn, "2026-26380")
+    xml = load_xml("2026-26380")
+    with conn:
+        assert store_document_text(conn, key, xml) is True
+    conn.execute("UPDATE document_text SET parser_version=0 WHERE doc_key=?", (key,))
+    conn.commit()
+    with conn:
+        assert store_document_text(conn, key, xml) is True
+    with conn:
+        assert store_document_text(conn, key, xml) is False

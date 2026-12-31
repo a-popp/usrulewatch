@@ -33,6 +33,48 @@ def cmd_reprocess(args) -> int:
     return 0 if stats["errors"] == 0 else 1
 
 
+def cmd_refresh_text(args) -> int:
+    """Re-fetch full-text XML for cached documents and re-parse sections.
+
+    Needed when the parser improves: XML content is unchanged, so the
+    hash-skip alone would never re-extract. store_document_text re-parses
+    whenever the stored parser_version is stale, so this only rewrites
+    rows that actually benefit.
+    """
+    import json
+    import time
+
+    from .ingest import store_document_text
+
+    conn = _open(args)
+    rows = conn.execute(
+        "SELECT d.doc_key, d.raw_json FROM documents d"
+        " JOIN document_text t ON t.doc_key = d.doc_key"
+    ).fetchall()
+    refetched = reparsed = errors = 0
+    with Client() as client:
+        for i, row in enumerate(rows):
+            url = json.loads(row["raw_json"]).get("full_text_xml_url")
+            if not url:
+                continue
+            if i:
+                time.sleep(args.delay)
+            try:
+                xml_bytes = client.get_xml(url)
+            except Exception as exc:  # noqa: BLE001 - record and continue
+                print(f"  xml fetch failed for {row['doc_key']}: {exc}")
+                errors += 1
+                continue
+            refetched += 1
+            with conn:
+                if store_document_text(conn, row["doc_key"], xml_bytes):
+                    reparsed += 1
+            if refetched % 100 == 0:
+                print(f"  progress: {refetched}/{len(rows)} fetched, {reparsed} re-parsed")
+    print(f"refresh-text complete: {refetched} fetched, {reparsed} re-parsed, {errors} errors")
+    return 0 if errors == 0 else 1
+
+
 def cmd_update(args) -> int:
     conn = _open(args)
     with Client() as client:
@@ -231,6 +273,12 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser("reprocess", help="recompute derived data from stored raw json")
     p.set_defaults(func=cmd_reprocess)
+
+    p = sub.add_parser(
+        "refresh-text", help="re-fetch full-text XML and re-parse preamble sections"
+    )
+    p.add_argument("--delay", type=float, default=0.4, help="seconds between XML fetches")
+    p.set_defaults(func=cmd_refresh_text)
 
     p = sub.add_parser("review", help="review queue operations")
     rsub = p.add_subparsers(dest="review_command", required=True)

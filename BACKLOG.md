@@ -95,3 +95,16 @@ Not yet scheduled; each notes its origin.
    instead of copying a number. Grounding validation caught it (number not
    in source). v4 added a never-compute-numbers rule. Watch for subtler
    arithmetic in review.
+
+## Summarization / display (from M2 review)
+
+5. **Voluntary vs mandatory compliance dates.** Origin: user M2 review.
+   Some rules carry both a voluntary compliance date and a mandatory
+   compliance date instead of a single effective date. Not yet handled
+   as a distinction; capture when the date model is next extended.
+
+6. **XML preamble sections can be siblings of PREAMB, not children.**
+   RESOLVED 2026-12-29 (parser v2). Recorded here because it explains why
+   v1-v5 summaries never saw supplementary information at all: the parser
+   only looked inside PREAMB, and SUPLINF is a top-level sibling in the
+   wild. All 1160 cached documents were affected.

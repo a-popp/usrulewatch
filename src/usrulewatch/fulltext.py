@@ -11,6 +11,8 @@ import re
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 
+PARSER_VERSION = 2
+
 SECTION_TAGS = {
     "SUM": "summary",
     "EFFDATE": "dates",
@@ -37,12 +39,12 @@ def parse_preamble(xml_bytes: bytes) -> PreambleSections:
         root = ET.fromstring(xml_bytes)
     except ET.ParseError:
         return PreambleSections(None, None, None, None)
-    preamb = root.find("PREAMB")
-    if preamb is None:
-        return PreambleSections(None, None, None, None)
+    # Section tags are document-unique structural markers, but their position
+    # varies: in some documents they are children of PREAMB, in others
+    # (e.g. 2026-26055) SUPLINF is a sibling after it. First occurrence wins.
     found: dict[str, str | None] = {value: None for value in SECTION_TAGS.values()}
-    for child in preamb:
-        tag = child.tag.split("}")[-1].upper()
-        if tag in SECTION_TAGS:
-            found[SECTION_TAGS[tag]] = _text_of(child) or None
+    for element in root.iter():
+        tag = element.tag.split("}")[-1].upper()
+        if tag in SECTION_TAGS and found[SECTION_TAGS[tag]] is None:
+            found[SECTION_TAGS[tag]] = _text_of(element) or None
     return PreambleSections(**found)

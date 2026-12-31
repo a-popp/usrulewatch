@@ -17,7 +17,7 @@ from dataclasses import dataclass
 from . import budget
 from .inference import worst_case_cost
 
-PROMPT_VERSION = "v5"
+PROMPT_VERSION = "v6"
 
 # Rough heuristic: 4 characters per token for English regulatory text.
 # The cap is a cost control, not a correctness boundary (model contexts
@@ -273,6 +273,40 @@ def validate_summary(parsed: dict, source_text: str) -> list[str]:
             not iso or iso not in source_text
         ):
             failures.append(f"date {match.group(0)!r} not found in source")
+
+    # Participation-date consistency: if the input DATES section offers a
+    # comment/reply/objection channel, its deadline must appear in the
+    # output. Mentioning the channel without the date - or omitting the
+    # deadline entirely - fails.
+    dates_section = re.search(
+        r"\[DATES\]\n(.*?)(?:\n\n\[|\Z)", source_text, re.DOTALL
+    )
+    if dates_section:
+        from .dates import parse_date_mentions
+
+        participation = [
+            m for m in parse_date_mentions(dates_section.group(1))
+            if m.kind in ("comment", "reply")
+        ]
+        if participation:
+            out_lower = output_text.lower()
+            covered = False
+            for mention in participation:
+                d = mention.date
+                forms = {
+                    f"{_MONTHS[d.month - 1]} {d.day}, {d.year}".lower(),
+                    f"{_MONTHS[d.month - 1][:3]} {d.day}, {d.year}".lower(),
+                    f"{_MONTHS[d.month - 1][:3]}. {d.day}, {d.year}".lower(),
+                    d.isoformat(),
+                }
+                if any(f in out_lower or f in output_text for f in forms):
+                    covered = True
+                    break
+            if not covered:
+                failures.append(
+                    "participation deadline from the document's dates is missing"
+                    " from the summary"
+                )
 
     # Banned stock phrasing (mirror of the visual-identity copy rules)
     banned = re.findall(

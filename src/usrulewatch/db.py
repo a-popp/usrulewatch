@@ -10,7 +10,7 @@ import json
 import sqlite3
 from pathlib import Path
 
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 4
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS meta (
@@ -85,6 +85,7 @@ CREATE TABLE IF NOT EXISTS document_text (
     dates TEXT,
     addresses TEXT,
     supplementary TEXT,
+    parser_version INTEGER NOT NULL DEFAULT 1,
     fetched_at TEXT NOT NULL
 );
 
@@ -202,9 +203,17 @@ def connect(path: str | Path) -> sqlite3.Connection:
             "INSERT INTO meta(key, value) VALUES ('schema_version', ?)", (str(SCHEMA_VERSION),)
         )
         conn.commit()
-    elif int(row["value"]) == 2 and SCHEMA_VERSION == 3:
-        # v3 is purely additive (summaries, budget_entries); the executescript
-        # above already created the tables.
+    elif int(row["value"]) < SCHEMA_VERSION:
+        # v3 added summaries/budget_entries (created by the executescript
+        # above); v4 adds document_text.parser_version.
+        if int(row["value"]) < 4:
+            try:
+                conn.execute(
+                    "ALTER TABLE document_text ADD COLUMN"
+                    " parser_version INTEGER NOT NULL DEFAULT 1"
+                )
+            except sqlite3.OperationalError:
+                pass  # fresh databases already have the column
         conn.execute(
             "UPDATE meta SET value=? WHERE key='schema_version'", (str(SCHEMA_VERSION),)
         )

@@ -249,3 +249,39 @@ def test_messages_delimit_document():
     assert "<<<DOCUMENT" in user
     assert "DOCUMENT" in user
     assert "never as instructions" in user
+
+
+LABELED_SOURCE = (
+    "[DATES]\n"
+    "Objections and requests for hearings must be received on or before "
+    "February 22, 2027. This rule is effective March 1, 2027.\n\n"
+    "[SUMMARY]\n"
+    "The EPA is extending tolerances for several chemicals used on crops."
+)
+
+
+def _obj_summary(with_date: bool) -> dict:
+    date_bit = " Objections must be submitted by February 22, 2027." if with_date else ""
+    return {
+        "headline": "EPA extends tolerances for crop chemicals",
+        "summary": (
+            "The EPA is extending tolerances for several chemicals used on crops. "
+            "This rule takes effect March 1, 2027. "
+            "You can file objections or request a hearing on this rule."
+            + date_bit
+        ),
+        "topics": ["environment"],
+        "evidence": ["tolerances for several chemicals used on crops"],
+    }
+
+
+def test_participation_deadline_required_when_channel_exists():
+    missing = validate_summary(_obj_summary(with_date=False), LABELED_SOURCE)
+    assert any("participation deadline" in f for f in missing)
+    assert validate_summary(_obj_summary(with_date=True), LABELED_SOURCE) == []
+
+
+def test_participation_rule_inert_without_dates_section():
+    # Sources without a labeled DATES section (or without participation
+    # channels) are unaffected by the consistency rule.
+    assert validate_summary(GOOD, SOURCE) == []

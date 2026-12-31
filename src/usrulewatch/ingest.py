@@ -335,24 +335,29 @@ def _apply_review_flags(conn, doc, key, deadline, withdrawal, correction, now):
 
 def store_document_text(conn, key, xml_bytes, now=None):
     """Cache extracted preamble sections by content hash. Returns True if new/changed."""
-    from .fulltext import parse_preamble
+    from .fulltext import PARSER_VERSION, parse_preamble
 
     now = now or utcnow()
     xhash = hashlib.sha256(xml_bytes).hexdigest()
     existing = conn.execute(
-        "SELECT xml_hash FROM document_text WHERE doc_key=?", (key,)
+        "SELECT xml_hash, parser_version FROM document_text WHERE doc_key=?", (key,)
     ).fetchone()
-    if existing and existing["xml_hash"] == xhash:
+    if (
+        existing
+        and existing["xml_hash"] == xhash
+        and existing["parser_version"] >= PARSER_VERSION
+    ):
         return False
     sections = parse_preamble(xml_bytes)
     conn.execute(
         "INSERT INTO document_text(doc_key, xml_hash, summary, dates, addresses,"
-        " supplementary, fetched_at) VALUES (?,?,?,?,?,?,?)"
+        " supplementary, parser_version, fetched_at) VALUES (?,?,?,?,?,?,?,?)"
         " ON CONFLICT(doc_key) DO UPDATE SET xml_hash=excluded.xml_hash,"
         " summary=excluded.summary, dates=excluded.dates, addresses=excluded.addresses,"
-        " supplementary=excluded.supplementary, fetched_at=excluded.fetched_at",
+        " supplementary=excluded.supplementary, parser_version=excluded.parser_version,"
+        " fetched_at=excluded.fetched_at",
         (key, xhash, sections.summary, sections.dates, sections.addresses,
-         sections.supplementary, now),
+         sections.supplementary, PARSER_VERSION, now),
     )
     conn.execute("UPDATE documents SET xml_hash=? WHERE doc_key=?", (xhash, key))
     return True
