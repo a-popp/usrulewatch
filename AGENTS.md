@@ -36,6 +36,10 @@ tests.
   official dates text. A model never infers them.
 - `comments_close_on` can be the *reply* deadline; the dates text is
   authoritative. `effective_on` can be wrong on proposed rules.
+- An API deadline with no corroborating date in the official text is
+  never displayed — it can be wrong in the dangerous direction (public
+  thinks it has more time than it does). These are flagged
+  `unverified-api-deadline` for human review instead.
 - Corrections (`C1-` numbers and `; Correction` titles) attach to the
   original document and never appear as separate items.
 - Overrides in `overrides.toml` are human decisions; they win over

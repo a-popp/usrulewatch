@@ -147,6 +147,8 @@ def select_comment_deadline(
     - Prefer the earliest valid general-comment date in the official text.
     - A date before the publication date is invalid (wrong-year guard).
     - Conflicts with the API field are flagged but the text date is shown.
+    - An API deadline with no text corroboration is never displayed: it can
+      be a reply deadline, wrong in the dangerous direction. Flagged instead.
     """
     pub = date.fromisoformat(publication_date)
     comment_mentions = [m for m in mentions if m.kind == "comment"]
@@ -169,18 +171,24 @@ def select_comment_deadline(
         return DeadlineResult(chosen.date, status, chosen.sentence, None)
 
     if comment_mentions:
-        # All comment dates predate publication: agency text likely has a wrong year.
+        # All comment dates predate publication: agency text likely has a wrong
+        # year. The API fallback is unverified and can be wrong in the
+        # dangerous direction, so nothing is displayed either way.
         worst = min(comment_mentions, key=lambda m: m.date)
         evidence = (
             f"comment date {worst.iso()} predates publication {publication_date}: "
             f"\"{worst.sentence}\""
         )
-        if api_date is not None:
-            return DeadlineResult(api_date, "unresolved", evidence, "wrong-year-suspected")
         return DeadlineResult(None, "unresolved", evidence, "wrong-year-suspected")
 
     if api_date is not None:
-        return DeadlineResult(api_date, "api-only", "no comment date found in dates text", None)
+        # Policy: an unverified API deadline is never displayed — it can be a
+        # reply deadline, wrong in the dangerous direction. Flag for review.
+        evidence = (
+            f"comments_close_on is {api_date.isoformat()} but no comment date "
+            "found in dates text"
+        )
+        return DeadlineResult(None, "api-only", evidence, "unverified-api-deadline")
 
     return DeadlineResult(None, "none", None, None)
 

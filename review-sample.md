@@ -86,7 +86,7 @@ Verify each item against its Federal Register page (html_url). Check: is the dis
 - dates text: The deadline for submitting written or electronic comments on the proposed rule was October 26, 2026.
 - api comments_close_on: 2026-10-26
 - api effective_on: None
-- **displayed deadline: 2026-10-26** (unresolved)
+- **displayed deadline: None** (unresolved)
 - displayed effective: None
 - evidence: comment date 2026-10-26 predates publication 2026-11-10: "The deadline for submitting written or electronic comments on the proposed rule was October 26, 2026."
 - flag: **correction** — correction_of=None corrections=[]
@@ -103,9 +103,10 @@ Verify each item against its Federal Register page (html_url). Check: is the dis
 - dates text: The comment and reply comment periods established by the document published on November 25, 2026, at 91 FR 76174, are extended to February 8, 2027, and March 10, 2027, respectively.
 - api comments_close_on: 2027-03-10
 - api effective_on: None
-- **displayed deadline: 2027-03-10** (api-only)
+- **displayed deadline: None** (api-only)
 - displayed effective: None
-- evidence: no comment date found in dates text
+- evidence: comments_close_on is 2027-03-10 but no comment date found in dates text
+- flag: **unverified-api-deadline** — comments_close_on is 2027-03-10 but no comment date found in dates text
 - date mentions: 2026-11-25 (reference), 2027-02-08 (reference), 2027-03-10 (reference)
 
 ### 2026-26079 — Solicitation of Proposals for New and Modified Safe Harbors and Special Fraud Al
@@ -116,9 +117,10 @@ Verify each item against its Federal Register page (html_url). Check: is the dis
 - dates text: To ensure consideration, public comments must be received no later than 5 p.m. on February 22, 2027.
 - api comments_close_on: 2027-02-22
 - api effective_on: None
-- **displayed deadline: 2027-02-22** (api-only)
+- **displayed deadline: None** (api-only)
 - displayed effective: None
-- evidence: no comment date found in dates text
+- evidence: comments_close_on is 2027-02-22 but no comment date found in dates text
+- flag: **unverified-api-deadline** — comments_close_on is 2027-02-22 but no comment date found in dates text
 - date mentions: 2027-02-22 (other)
 
 ### 2026-26072 — Reexport Retransfer Exemption and General Licenses
@@ -129,9 +131,10 @@ Verify each item against its Federal Register page (html_url). Check: is the dis
 - dates text: Effective date: The rule is effective on February 22, 2027.
 - api comments_close_on: 2027-02-05
 - api effective_on: 2027-02-22
-- **displayed deadline: 2027-02-05** (api-only)
+- **displayed deadline: None** (api-only)
 - displayed effective: 2027-02-22
-- evidence: no comment date found in dates text
+- evidence: comments_close_on is 2027-02-05 but no comment date found in dates text
+- flag: **unverified-api-deadline** — comments_close_on is 2027-02-05 but no comment date found in dates text
 - date mentions: 2027-02-22 (effective)
 
 ## text-only deadline

@@ -70,3 +70,12 @@ or summarization on top.
   date decides its kind (comment/reply/paperwork/effective/other).
 - `overrides.toml` is the resolution mechanism; overrides pin the source
   hash they were reviewed against and go stale when upstream data changes.
+
+## Objection deadlines have no structured representation (confirmed 2026-12-29)
+
+The complete API field list contains exactly two date fields:
+`comments_close_on` and `effective_on`. There is no objections/hearing-request
+field. Objection windows on final rules (e.g. `2026-26133`, `2026-26055`)
+therefore NEVER appear in structured data — full-text extraction is the only
+possible source. User confirmed objection deadlines are comment-equivalent
+in the "what you can do" mental model when no comment period exists.

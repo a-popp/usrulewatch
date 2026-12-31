@@ -3,7 +3,9 @@
 from datetime import date
 
 
-from usrulewatch.dates import parse_date_mentions, select_comment_deadline, select_effective_date
+from usrulewatch.dates import (
+    DateMention, parse_date_mentions, select_comment_deadline, select_effective_date,
+)
 
 from conftest import load_doc
 
@@ -83,10 +85,22 @@ def test_correction_effective():
     assert k.get("2026-12-23") == "effective"
 
 
-def test_no_comment_date_falls_back_to_api():
+def test_unverified_api_deadline_is_never_displayed():
     result = select_comment_deadline([], "2027-03-01", "2027-01-01")
-    assert result.display_date == date(2027, 3, 1)
+    assert result.display_date is None
     assert result.status == "api-only"
+    assert result.flag_reason == "unverified-api-deadline"
+    assert "2027-03-01" in (result.evidence or "")
+
+
+def test_wrong_year_never_falls_back_to_api():
+    mentions = [
+        DateMention(date=date(2026, 1, 4), kind="comment", sentence="comments due January 4, 2026")
+    ]
+    result = select_comment_deadline(mentions, "2027-01-04", "2026-12-21")
+    assert result.display_date is None
+    assert result.status == "unresolved"
+    assert result.flag_reason == "wrong-year-suspected"
 
 
 def test_no_dates_at_all():

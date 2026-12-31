@@ -295,6 +295,7 @@ def _ingest_relationships(conn, doc, key, pubdate):
 
 MACHINE_REASONS = {
     "deadline-conflict", "wrong-year-suspected", "withdrawal", "correction", "missing-dates",
+    "unverified-api-deadline",
 }
 
 
