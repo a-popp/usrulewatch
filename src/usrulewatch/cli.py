@@ -196,7 +196,8 @@ def cmd_secrets_set(args) -> int:
 
 def cmd_secrets_status(args) -> int:
     for name in KNOWN_SECRETS:
-        print(f"{name:<24}  {secret_source(name) or 'not found'}")
+        configured = secret_source(name) is not None
+        print(f"{name:<24}  {'configured' if configured else 'not found'}")
     return 0
 
 
