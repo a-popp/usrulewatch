@@ -118,8 +118,11 @@ def build_prompt_input(doc: dict, sections: dict | None) -> PromptInput:
     add("DATES", api_dates or xml_dates)
     if sections:
         add("SUMMARY", sections.get("summary"))
-        add("SUPPLEMENTARY INFORMATION", sections.get("supplementary"))
+        # Addresses before supplementary: truncation cuts the tail, and
+        # how-to-participate instructions matter more than the tail of what
+        # is often a very long background section.
         add("ADDRESSES", sections.get("addresses"))
+        add("SUPPLEMENTARY INFORMATION", sections.get("supplementary"))
 
     full = "\n\n".join(parts)
     cap_chars = MAX_INPUT_TOKENS * CHARS_PER_TOKEN - 2000  # leave room for the template
