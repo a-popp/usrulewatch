@@ -183,7 +183,7 @@ def cmd_report(args) -> int:
 
 def cmd_secrets_set(args) -> int:
     if args.name not in KNOWN_SECRETS:
-        print(f"unknown secret {args.name!r}; known: {', '.join(KNOWN_SECRETS)}", file=sys.stderr)
+        print("unknown secret name", file=sys.stderr)
         return 1
     entered = getpass.getpass(f"enter value for {args.name} (not echoed): ")
     if not entered.strip():
