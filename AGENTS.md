@@ -11,8 +11,11 @@
 <!-- END MANAGED WORKSPACE BLOCK -->
 
 Public-interest static site turning Federal Register rules and proposed rules
-into plain-language summaries. Milestone 1 is ingestion only: no paid calls,
-no summarization, no site generation.
+into plain-language summaries. Milestone 1 (ingestion) is done; Milestone 2
+(summaries) uses DigitalOcean serverless inference with the production model
+`glm-5.3-flash`, chosen by bake-off. Paid calls require a model access key
+(stored in the OS keyring via `usrulewatch secrets set do-model-access-key`)
+and always go through the budget ledger; the monthly hard cap is $20.
 
 ## Commands
 
@@ -45,6 +48,11 @@ tests.
 - Overrides in `overrides.toml` are human decisions; they win over
   computed values and go stale when the source hash changes.
 - Re-running ingestion must never duplicate rows or repeat work.
+- Summaries are cached on source hash + prompt version + model. Validation
+  is the trust layer: evidence quotes must be verbatim in the source, and
+  every date and number must appear in the source — counting and arithmetic
+  by the model are violations, not features. Bump `PROMPT_VERSION` whenever
+  the prompt or input assembly changes.
 
 ## Visual identity (applies from Milestone 3)
 

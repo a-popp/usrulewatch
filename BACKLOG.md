@@ -80,3 +80,18 @@ Not yet scheduled; each notes its origin.
    (current), (b) display nothing when unverified, (c) hybrid — display
    but with stronger warning treatment. Affects how many documents show
    any deadline at all.
+
+## From the M2 bake-off (added during production eval)
+
+8. **XML dates-section extraction gap.** 139 of 1903 listed documents (7%)
+   have API `dates_text` but an empty extracted XML dates section
+   (163/1160 overall). Undetermined whether the upstream XML lacks the
+   section or `fulltext.py` misses a variant. Summarization input now uses
+   API `dates_text` as primary (it is first-party data the display already
+   trusts), but the extraction gap itself is uninvestigated.
+
+9. **Models count and compute when told not to infer.** v3 failure:
+   `2026-24825` headline said "14 Species" — the model counted petitions
+   instead of copying a number. Grounding validation caught it (number not
+   in source). v4 added a never-compute-numbers rule. Watch for subtler
+   arithmetic in review.
