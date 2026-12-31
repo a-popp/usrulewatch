@@ -158,7 +158,7 @@ def test_inference_parses_completion():
 
 def test_worst_case_cost_ordering():
     cheap = worst_case_cost("openai-gpt-oss-120b", 15000, MAX_OUTPUT_TOKENS)
-    pricey = worst_case_cost("deepseek-v4.1-flash", 15000, MAX_OUTPUT_TOKENS)
+    pricey = worst_case_cost("deepseek-v4.1-flash-1214", 15000, MAX_OUTPUT_TOKENS)
     assert cheap < pricey
 
 

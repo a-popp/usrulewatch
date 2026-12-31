@@ -21,7 +21,7 @@ AUTH_SCHEME = "Bearer"
 MODELS = {
     "glm-5.3-flash": {"input": 0.15 / 1e6, "output": 0.50 / 1e6},
     "openai-gpt-oss-120b": {"input": 0.10 / 1e6, "output": 0.70 / 1e6},
-    "deepseek-v4.1-flash": {"input": 0.30 / 1e6, "output": 1.20 / 1e6},
+    "deepseek-v4.1-flash-1214": {"input": 0.30 / 1e6, "output": 1.20 / 1e6},
 }
 
 BAKEOFF_MODELS = list(MODELS)

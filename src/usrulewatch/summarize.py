@@ -17,7 +17,7 @@ from dataclasses import dataclass
 from . import budget
 from .inference import worst_case_cost
 
-PROMPT_VERSION = "v1"
+PROMPT_VERSION = "v2"
 
 # Rough heuristic: 4 characters per token for English regulatory text.
 # The cap is a cost control, not a correctness boundary (model contexts
@@ -57,7 +57,8 @@ what changes, and what a member of the public can do (for example comment, \
 or nothing if it is final)",
   "topics": ["one to four topics from this exact list: """ + ", ".join(TOPICS) + """"],
   "evidence": ["verbatim quotes copied exactly from the document text that \
-support the key claims", "two to four quotes"]
+support the key claims; copy the text only, do not wrap quotes in quotation \
+marks", "two to four quotes"]
 }"""
 
 USER_TEMPLATE = """\
@@ -155,7 +156,9 @@ def _norm_digits(s: str) -> str:
 
 
 def _numbers_in(text: str) -> list[str]:
-    return re.findall(r"\d[\d,]*\.?\d*", text)
+    # Decimal point only when digits follow; a trailing sentence period
+    # ("...by 2031.") is not part of the number.
+    return re.findall(r"\d[\d,]*(?:\.\d+)?", text)
 
 
 def _expand_date_formats(match: re.Match) -> list[str]:
@@ -215,7 +218,10 @@ def validate_summary(parsed: dict, source_text: str) -> list[str]:
             if not isinstance(quote, str) or len(quote) < 10:
                 failures.append("evidence quote missing or too short")
                 continue
-            norm_quote = re.sub(r"\s+", " ", quote)
+            # Decorative wrapping quotes are typography, not substance: strip
+            # them before the verbatim check. The content must still match.
+            stripped = quote.strip().strip("\"'“”‘’")
+            norm_quote = re.sub(r"\s+", " ", stripped)
             if norm_quote not in norm_source:
                 failures.append(f"evidence quote not verbatim in source: {quote[:80]!r}")
 
@@ -343,7 +349,8 @@ def summarize_document(
     out_total = 0
     try:
         completion = client.complete(
-            model, messages, max_completion_tokens=MAX_OUTPUT_TOKENS
+            model, messages, max_completion_tokens=MAX_OUTPUT_TOKENS,
+            extra={"reasoning_effort": "low"},
         )
         total_cost += completion.cost_usd
         in_total += completion.input_tokens
@@ -369,7 +376,8 @@ def summarize_document(
                 },
             ]
             completion2 = client.complete(
-                model, retry_messages, max_completion_tokens=MAX_OUTPUT_TOKENS
+                model, retry_messages, max_completion_tokens=MAX_OUTPUT_TOKENS,
+                extra={"reasoning_effort": "low"},
             )
             total_cost += completion2.cost_usd
             in_total += completion2.input_tokens

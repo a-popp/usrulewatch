@@ -6,12 +6,15 @@ import json
 import sqlite3
 from collections import Counter
 
+from .summarize import PROMPT_VERSION
+
 
 def comparison(conn: sqlite3.Connection) -> dict:
     """Aggregate per-model stats from the summaries table."""
     rows = conn.execute(
         "SELECT model, validation, cost_usd, input_tokens, output_tokens,"
-        " validation_detail, truncated_input FROM summaries"
+        " validation_detail, truncated_input FROM summaries WHERE prompt_version=?",
+        (PROMPT_VERSION,),
     ).fetchall()
 
     models: dict[str, dict] = {}
@@ -83,7 +86,8 @@ def render_review_packet(conn: sqlite3.Connection, limit_docs: int | None = None
         lines.append("")
         lines.append(f"`{doc['document_number']}` — {doc['type']}")
         rows = conn.execute(
-            "SELECT * FROM summaries WHERE doc_key=? ORDER BY model", (doc["doc_key"],)
+            "SELECT * FROM summaries WHERE doc_key=? AND prompt_version=? ORDER BY model",
+            (doc["doc_key"], PROMPT_VERSION),
         ).fetchall()
         for row in rows:
             lines.append("")
