@@ -204,9 +204,16 @@ def _expand_date_formats(match: re.Match) -> list[str]:
     day = int(match.group("day"))
     year = int(match.group("year"))
     forms = []
+    if 10 <= day % 100 <= 20:
+        suffix = "th"
+    else:
+        suffix = {1: "st", 2: "nd", 3: "rd"}.get(day % 10, "th")
     for mon in {month, month[:3], month[:3] + "."}:
         forms.append(f"{mon} {day}, {year}")
         forms.append(f"{mon} {day:02d}, {year}")
+        forms.append(f"{mon} {day} {year}")
+        forms.append(f"{mon} {day}{suffix}, {year}")
+        forms.append(f"{mon} {day}{suffix} {year}")
     return forms
 
 
