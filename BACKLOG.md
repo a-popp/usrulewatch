@@ -110,3 +110,25 @@ Not yet scheduled; each notes its origin.
    v1-v5 summaries never saw supplementary information at all: the parser
    only looked inside PREAMB, and SUPLINF is a top-level sibling in the
    wild. All 1160 cached documents were affected.
+
+## Site features (from M2 acceptance)
+
+7. **Public "flag this summary as incorrect" feature — no logins.**
+   Origin: user direction at M2 acceptance (2026-12-31). Readers must be
+   able to report a wrong summary. Since there are no accounts, genuine
+   reports must be distinguished from spam and accidental clicks. Signals
+   to combine (user is open to suggestions): report rate relative to page
+   views, client IP address patterns, and raw report instances. Additional
+   design considerations to evaluate when scheduled:
+   - The site is static, so flagging needs a minimal write endpoint
+     (serverless function, form backend, or similar) — this is the first
+     dynamic component and affects the hosting architecture.
+   - Accidental-click resistance: two-step confirm ("report sent" only
+     after a second click), possibly a short required reason selection.
+   - Spam resistance: per-IP rate limiting, honeypot fields,
+     time-on-page minimums, report/view ratio anomaly detection, and
+     never auto-changing content based on flags — flags feed the existing
+     human review queue (`review_flags`) and nothing else.
+   - A correction workflow already exists conceptually: flag → human
+     verifies → `overrides.toml` or regeneration — wire the public flag
+     into that loop rather than building a parallel one.
