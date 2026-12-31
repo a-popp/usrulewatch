@@ -181,6 +181,31 @@ def cmd_bakeoff(args) -> int:
     return 0
 
 
+def cmd_summarize(args) -> int:
+    from .production import estimate_cost, run_summarize, select_eval_documents
+
+    conn = _open(args)
+    docs = select_eval_documents(conn, args.docs, model=args.model)
+    if not docs:
+        print("no eligible documents found")
+        return 1
+    est = estimate_cost(conn, docs, args.model)
+    print(f"summarize: {len(docs)} documents on {args.model}, worst-case ${est:.4f}")
+    if args.dry_run:
+        for doc in docs:
+            print(f"  {doc['doc_key']:<28} {str(doc['deadline_status']):<12}"
+                  f" {(doc['title'] or '')[:60]}")
+        return 0
+    if not args.yes:
+        answer = input("proceed with paid inference calls? [y/N] ")
+        if answer.strip().lower() != "y":
+            print("aborted")
+            return 1
+    stats = run_summarize(conn, docs, model=args.model, cap=args.cap)
+    print(f"summarize complete: {stats}")
+    return 0 if stats.get("errors", 0) == 0 else 1
+
+
 def cmd_bakeoff_report(args) -> int:
     from .bakeoff_report import write_reports
 
@@ -242,6 +267,14 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser("bakeoff-report", help="write bake-off comparison and review packet")
     p.set_defaults(func=cmd_bakeoff_report)
+
+    p = sub.add_parser("summarize", help="summarize documents with the production model")
+    p.add_argument("--docs", type=int, default=35)
+    p.add_argument("--model", default="glm-5.3-flash")
+    p.add_argument("--cap", type=float, default=20.0, help="monthly budget cap in USD")
+    p.add_argument("--dry-run", action="store_true", help="selection and cost estimate only")
+    p.add_argument("--yes", action="store_true", help="spend without interactive confirmation")
+    p.set_defaults(func=cmd_summarize)
     return parser
 
 

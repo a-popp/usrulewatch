@@ -63,13 +63,24 @@ def render_comparison(models: dict) -> str:
     return "\n".join(lines)
 
 
-def render_review_packet(conn: sqlite3.Connection, limit_docs: int | None = None) -> str:
+def render_review_packet(
+    conn: sqlite3.Connection, limit_docs: int | None = None, model: str | None = None
+) -> str:
     """Side-by-side summaries per document for human readability review."""
-    docs = conn.execute(
-        "SELECT DISTINCT s.doc_key, d.title, d.type, d.document_number"
-        " FROM summaries s JOIN documents d ON d.doc_key = s.doc_key"
-        " ORDER BY d.publication_date DESC"
-    ).fetchall()
+    if model:
+        docs = conn.execute(
+            "SELECT DISTINCT s.doc_key, d.title, d.type, d.document_number"
+            " FROM summaries s JOIN documents d ON d.doc_key = s.doc_key"
+            " WHERE s.model=? AND s.prompt_version=?"
+            " ORDER BY d.publication_date DESC",
+            (model, PROMPT_VERSION),
+        ).fetchall()
+    else:
+        docs = conn.execute(
+            "SELECT DISTINCT s.doc_key, d.title, d.type, d.document_number"
+            " FROM summaries s JOIN documents d ON d.doc_key = s.doc_key"
+            " ORDER BY d.publication_date DESC"
+        ).fetchall()
     if limit_docs:
         docs = docs[:limit_docs]
 
@@ -85,10 +96,17 @@ def render_review_packet(conn: sqlite3.Connection, limit_docs: int | None = None
         lines.append(f"## {doc['title']}")
         lines.append("")
         lines.append(f"`{doc['document_number']}` — {doc['type']}")
-        rows = conn.execute(
-            "SELECT * FROM summaries WHERE doc_key=? AND prompt_version=? ORDER BY model",
-            (doc["doc_key"], PROMPT_VERSION),
-        ).fetchall()
+        if model:
+            rows = conn.execute(
+                "SELECT * FROM summaries WHERE doc_key=? AND prompt_version=? AND model=?"
+                " ORDER BY model",
+                (doc["doc_key"], PROMPT_VERSION, model),
+            ).fetchall()
+        else:
+            rows = conn.execute(
+                "SELECT * FROM summaries WHERE doc_key=? AND prompt_version=? ORDER BY model",
+                (doc["doc_key"], PROMPT_VERSION),
+            ).fetchall()
         for row in rows:
             lines.append("")
             lines.append(f"### {row['model']} — {row['validation']}")
@@ -121,4 +139,8 @@ def write_reports(conn: sqlite3.Connection, out_dir: str = ".") -> tuple[str, st
     packet_path = Path(out_dir) / "bakeoff-review-packet.md"
     comp_path.write_text(comp, encoding="utf-8")
     packet_path.write_text(packet, encoding="utf-8")
+
+    production = render_review_packet(conn, model="glm-5.3-flash")
+    prod_path = Path(out_dir) / "review-packet.md"
+    prod_path.write_text(production, encoding="utf-8")
     return str(comp_path), str(packet_path)

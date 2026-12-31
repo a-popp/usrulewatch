@@ -17,7 +17,7 @@ from dataclasses import dataclass
 from . import budget
 from .inference import worst_case_cost
 
-PROMPT_VERSION = "v2"
+PROMPT_VERSION = "v3"
 
 # Rough heuristic: 4 characters per token for English regulatory text.
 # The cap is a cost control, not a correctness boundary (model contexts
@@ -53,8 +53,12 @@ Respond with a single JSON object, no other text:
 {
   "headline": "plain-language title, 90 characters or fewer",
   "summary": "2 to 4 short paragraphs: what this document is, who it affects, \
-what changes, and what a member of the public can do (for example comment, \
-or nothing if it is final)",
+what changes, and what a member of the public can do. Check the document's \
+dates carefully: if it gives a deadline for comments, objections, or hearing \
+requests, name that channel and its date even when the document is a final \
+rule — final rules can still accept objections or hearing requests. Only say \
+there is nothing the public can do when the document offers no participation \
+channel at all",
   "topics": ["one to four topics from this exact list: """ + ", ".join(TOPICS) + """"],
   "evidence": ["verbatim quotes copied exactly from the document text that \
 support the key claims; copy the text only, do not wrap quotes in quotation \
