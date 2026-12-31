@@ -39,6 +39,9 @@ tests.
   official dates text. A model never infers them.
 - `comments_close_on` can be the *reply* deadline; the dates text is
   authoritative. `effective_on` can be wrong on proposed rules.
+- Neither the API `dates_text` nor the XML dates section is reliably
+  complete on its own: each sometimes carries deadlines the other omits
+  (2026-26192, 2026-22739). Merge both for any consumer-facing use.
 - An API deadline with no corroborating date in the official text is
   never displayed — it can be wrong in the dangerous direction (public
   thinks it has more time than it does). These are flagged

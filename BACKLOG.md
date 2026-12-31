@@ -13,11 +13,13 @@ Not yet scheduled; each notes its origin.
    the flag is a false positive. Clauses with past-tense framing
    ("was", "were due", "closed") should classify as `reference`.
 
-2. **Time-of-day insertion defeats extraction.**
+2. **Interposed phrases defeat extraction (time-of-day, agency names).**
    Origin: review item 8 (`2026-26079`). "must be received no later than
    5 p.m. on February 22, 2027" — ordinary deadline phrasing the
    classifier missed (fell back to api-only). Handle optional time-of-day
-   between the deadline keyword and the date.
+   between the deadline keyword and the date. Same failure class from M2:
+   "must be received by the U.S. Department of Labor by February 22, 2027"
+   (2026-26192) — interposed agency name — classifies as `other`.
 
 3. **Extension-notice phrasing.**
    Origin: review item 7 (`2026-26327`). "extended to February 8, 2027,

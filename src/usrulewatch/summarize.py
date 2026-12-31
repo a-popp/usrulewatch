@@ -17,7 +17,7 @@ from dataclasses import dataclass
 from . import budget
 from .inference import worst_case_cost
 
-PROMPT_VERSION = "v6"
+PROMPT_VERSION = "v7"
 
 # Rough heuristic: 4 characters per token for English regulatory text.
 # The cap is a cost control, not a correctness boundary (model contexts
@@ -109,13 +109,23 @@ def build_prompt_input(doc: dict, sections: dict | None) -> PromptInput:
             parts.append(f"[{label}]\n{text.strip()}")
 
     add("ABSTRACT", doc.get("abstract"))
-    # The API dates_text is first-party structured data and the same source
-    # the deadline display trusts; the XML dates section is a fallback when
-    # the API field is absent. (7% of documents have API dates but no
-    # extractable XML dates section.)
-    api_dates = doc.get("dates_text")
-    xml_dates = (sections or {}).get("dates")
-    add("DATES", api_dates or xml_dates)
+    # Neither dates source is reliably complete on its own: the API
+    # dates_text sometimes omits deadlines the XML dates section carries
+    # (2026-26192: comment deadline missing from the API text), and 7% of
+    # documents have API dates but no extractable XML dates section. Merge
+    # both, deduplicating when they agree.
+    api_dates = (doc.get("dates_text") or "").strip()
+    xml_dates = ((sections or {}).get("dates") or "").strip()
+    if api_dates and xml_dates:
+        if xml_dates in api_dates:
+            merged_dates = api_dates
+        elif api_dates in xml_dates:
+            merged_dates = xml_dates
+        else:
+            merged_dates = api_dates + "\n" + xml_dates
+    else:
+        merged_dates = api_dates or xml_dates
+    add("DATES", merged_dates)
     if sections:
         add("SUMMARY", sections.get("summary"))
         # Addresses before supplementary: truncation cuts the tail, and
@@ -310,6 +320,19 @@ def validate_summary(parsed: dict, source_text: str) -> list[str]:
                     "participation deadline from the document's dates is missing"
                     " from the summary"
                 )
+        elif re.search(r"\b(comments?|objections?|hearing)\b", dates_section.group(1), re.I):
+            # The proximity classifier can miss participation deadlines
+            # when agency names or times of day intervene ("must be received
+            # by the U.S. Department of Labor by February 22, 2027" parses as
+            # kind 'other'). Fallback: participation language plus any date
+            # in the blob means the output must carry at least one date.
+            blob = dates_section.group(1)
+            if _DATE_RE.search(blob) or _ISO_RE.search(blob):
+                if not (_DATE_RE.search(output_text) or _ISO_RE.search(output_text)):
+                    failures.append(
+                        "participation language in the document's dates but no"
+                        " date in the summary"
+                    )
 
     # Banned stock phrasing (mirror of the visual-identity copy rules)
     banned = re.findall(
